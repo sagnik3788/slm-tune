@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Tool Calling</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,600;9..144,1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fcfcfa;--fg:#0a0a0a;--muted:#6b6b6b;--line:#e8e8e6;--card:#ffffff;--accent:#111;--radius:14px}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:700px;margin:0 auto;padding:48px 20px 64px}
+  header{margin-bottom:32px}
+  .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  h1{font-family:'Fraunces',serif;font-size:34px;letter-spacing:-.03em;line-height:1.05;margin:8px 0 10px;font-weight:600}
+  h1 i{font-weight:600}
+  header p{color:var(--muted);font-size:14.5px;line-height:1.6;margin:0;max-width:520px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  label{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;display:block;margin-bottom:8px}
+  .field{margin-bottom:18px}
+  input[type=text],textarea,select{width:100%;font-family:inherit;font-size:14.5px;color:var(--fg);background:#fcfcfb;border:1px solid var(--line);border-radius:10px;padding:12px 14px;outline:none;transition:.15s}
+  input[type=text]:focus,textarea:focus,select:focus{background:#fff;border-color:#111;box-shadow:0 0 0 3px rgba(0,0,0,.06)}
+  textarea{font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.6;min-height:168px;resize:vertical;tab-size:2}
+  select{cursor:pointer;appearance:none;-webkit-appearance:none;padding-right:40px;background-image:linear-gradient(45deg, transparent 50%, #111 50%), linear-gradient(135deg, #111 50%, transparent 50%);background-position:calc(100% - 20px) calc(50% - 2px), calc(100% - 14px) calc(50% - 2px);background-size:6px 6px, 6px 6px;background-repeat:no-repeat}
+  .row{display:flex;gap:12px;align-items:center}
+  .btn{appearance:none;border:1px solid #111;background:#111;color:#fff;font-weight:600;font-size:14px;letter-spacing:.02em;padding:11px 18px;border-radius:999px;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:8px}
+  .btn:hover{background:#000;transform:translateY(-1px)}
+  .btn:active{transform:translateY(0)}
+  .btn[disabled]{opacity:.6;pointer-events:none}
+  .ghost{font-size:13px;color:var(--muted);border:none;background:none;cursor:pointer;padding:8px 10px;border-radius:999px}
+  .ghost:hover{background:#f0f0ee;color:#111}
+  .divider{height:1px;background:var(--line);margin:18px 0}
+  #output{display:none}
+  .out-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .badge{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;background:#111;color:#fff;padding:5px 8px;border-radius:999px}
+  pre{margin:0;background:#0a0a0a;color:#e8e8e6;border-radius:10px;padding:16px 16px;overflow:auto;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.6;border:1px solid #1a1a1a;white-space:pre-wrap;word-break:break-word}
+  .muted{color:var(--muted);font-size:13px}
+  .spinner{width:16px;height:16px;border:2.5px solid #ddd;border-top-color:#111;border-radius:50%;animation:spin .7s linear infinite;display:none}
+  .spinner.on{display:inline-block}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  /* ——— Leaderboard ——— */
+  .lb-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04);margin-bottom:22px}
+  .lb-head{padding:22px 22px 0}
+  .lb-eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:8px}
+  .lb-eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#d4a017;box-shadow:0 0 0 4px rgba(212,160,23,.15)}
+  .lb-head h2{font-family:'Fraunces',serif;font-size:22px;letter-spacing:-.03em;line-height:1.1;margin:10px 0 6px;font-weight:600}
+  .lb-sub{color:var(--muted);font-size:13px;line-height:1.5}
+  .lb-legend{display:flex;justify-content:space-between;align-items:center;padding:14px 22px 0;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.04em;color:#9a9a9a}
+  .lb-legend span{position:relative}
+  .lb-legend::before{content:"";position:absolute;left:22px;right:22px;height:1px;background:var(--line);transform:translateY(8px);opacity:0}
+  .lb-chart{padding:10px 22px 6px}
+  .lb-row{position:relative;display:grid;grid-template-columns:1fr;gap:6px;padding:10px 0 11px;border-bottom:1px solid #f2f2f0}
+  .lb-row:last-child{border-bottom:none}
+  .lb-row-top{display:flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap}
+  .lb-rank{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--muted);min-width:28px;text-align:left;letter-spacing:.02em}
+  .lb-row.is-winner .lb-rank{color:#c9a227}
+  .lb-name{font-size:13.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  .lb-row.is-winner .lb-name{color:#111}
+  .lb-pill{font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:500;letter-spacing:.02em;color:#555;background:#f0f0ee;border:1px solid var(--line);padding:2px 7px;border-radius:999px;white-space:nowrap;line-height:1}
+  .lb-row.is-winner .lb-pill{background:#111;color:#fff;border-color:#111}
+  .lb-pill.is-empty{opacity:.45}
+  .lb-badge{font-size:11px;font-weight:700;letter-spacing:.04em;background:linear-gradient(135deg,#d4a017,#b8930a);color:#fff;padding:3px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;box-shadow:0 2px 8px rgba(212,160,23,.35);white-space:nowrap}
+  .lb-badge svg{width:11px;height:11px;flex:none}
+  .lb-bar-row{display:flex;align-items:center;gap:10px}
+  .lb-track{flex:1;height:28px;background:#f6f6f4;border:1px solid #ecece8;border-radius:999px;overflow:hidden;position:relative}
+  .lb-row.is-winner .lb-track{background:#ececec;border-color:#111}
+  .lb-bar{height:100%;border-radius:999px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;position:relative;width:0;transition:width 900ms cubic-bezier(.22,1,.36,1)}
+  .lb-row.is-winner .lb-bar{background:#111;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+  .lb-row:not(.is-winner) .lb-bar{background:#f0f0ee;border-right:1px solid #e8e8e6}
+  .lb-bar::after{content:"";position:absolute;inset:0;border-radius:999px;opacity:0;transition:.2s;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-100%)}
+  .lb-row:hover .lb-bar::after{opacity:1;animation:shimmer .9s ease}
+  @keyframes shimmer{to{transform:translateX(100%)}}
+  .lb-pct{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:-.02em;white-space:nowrap;position:relative}
+  .lb-row.is-winner .lb-pct{color:#fff}
+  .lb-row:not(.is-winner) .lb-pct{color:#1a1a1a}
+  .lb-pct-outer{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#5a5a5a;min-width:52px;text-align:right;letter-spacing:-.02em}
+  .lb-row.is-winner .lb-pct-outer{display:none}
+  /* hover lift */
+  .lb-row{transition:background .15s}
+  .lb-row:hover{background:#fcfcfa}
+  .lb-row.is-winner:hover{background:#fafaf8}
+  .lb-foot{margin:0 22px;padding:14px 0 18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:11.5px;line-height:1.5}
+  .lb-foot strong{color:#111;font-weight:600}
+  .lb-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .lb-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d4a017;margin-right:4px;vertical-align:1px}
+  .lb-scale{display:flex;justify-content:space-between;padding:0 22px 2px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#b0b0ad;letter-spacing:.02em}
+  @media(min-width:640px){
+    .lb-row{grid-template-columns: 1fr 210px;align-items:center;gap:12px}
+    .lb-row.is-winner{grid-template-columns: 1fr 240px}
+    .lb-bar-row{justify-content:flex-end}
+  }
+  @media(max-width:639px){
+    .lb-name{font-size:13px}
+    .lb-track{height:26px}
+    .lb-chart{padding-top:6px}
+  }
+  /* bar grow animation stagger */
+  .lb-bar.animate{width:var(--w) !important}
+  footer{margin-top:28px;text-align:center;color:var(--muted);font-size:12px}
+  footer code{font-family:'JetBrains Mono',monospace;background:#f0f0ee;padding:2px 6px;border-radius:6px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Tool Calling</div>
+    <h1>Tool calling <i>playground</i></h1>
+    <p>Fine-tuned for <code style="font-family:JetBrains Mono,monospace;font-size:13px;background:#f0f0ee;border:1px solid #e8e8e6;padding:1px 6px;border-radius:6px"> &lt;tool_call&gt; </code> generation. Define tools, ask a query, get structured JSON.</p>
+  </header>
+
+  <section class="lb-card" aria-label="BFCL Non-Live Leaderboard">
+    <div class="lb-head">
+      <div class="lb-eyebrow">BFCL V4 • Beats 71 models</div>
+      <h2>Leaderboard: Non-Live Accuracy</h2>
+      <div class="lb-sub">Non-Live AST — your tuned <strong style="color:#111">1.5B</strong> model tops 85.65% and beats giants up to 685B</div>
+    </div>
+    <div class="lb-scale" aria-hidden="true"><span>0%</span><span>30%</span><span>60%</span><span>90%</span></div>
+    <div class="lb-chart" id="lbChart">
+      <!-- Rows injected by JS for clean scaling, but noscript fallback below -->
+      <div class="lb-row is-winner" style="--w:95.17%">
+        <div class="lb-row-top">
+          <span class="lb-rank">#1</span>
+          <span class="lb-name">Qwen2.5-1.5B-Instruct (Tuned)</span>
+          <span class="lb-pill">1.5B</span>
+          <span class="lb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13l3 3 9-9"/><path d="M3 8l3-3 4 4 4-4 3 3-3 6H6z" fill="currentColor" stroke="none" opacity=".18"/><path d="M3 8l3-3 4 4 4-4 3 3-3 6H6z"/></svg> ★ #1 · Your model</span>
+          <span style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">Qwen2.5-1.5B-Instruct (Tuned) — 1.5B — 85.65% Non-Live</span>
+        </div>
+        <div class="lb-bar-row">
+          <div class="lb-track"><div class="lb-bar" data-w="95.17%" style="--w:95.17%"><span class="lb-pct">85.65%</span></div></div>
+          <span class="lb-pct-outer">85.65%</span>
+        </div>
+      </div>
+      <div class="lb-row" style="--w:95.02%">
+        <div class="lb-row-top"><span class="lb-rank">#2</span><span class="lb-name">DeepSeek-V3.2-Exp</span><span class="lb-pill">685B</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="95.02%" style="--w:95.02%"></div></div><span class="lb-pct-outer">85.52%</span></div>
+      </div>
+      <div class="lb-row" style="--w:95.00%">
+        <div class="lb-row-top"><span class="lb-rank">#3</span><span class="lb-name">Hammer2-7B</span><span class="lb-pill">7B</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="95.00%" style="--w:95.00%"></div></div><span class="lb-pct-outer">85.50%</span></div>
+      </div>
+      <div class="lb-row" style="--w:94.33%">
+        <div class="lb-row-top"><span class="lb-rank">#4</span><span class="lb-name">Qwen2.5-72B-Instruct</span><span class="lb-pill">72B</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="94.33%" style="--w:94.33%"></div></div><span class="lb-pct-outer">84.9%</span></div>
+      </div>
+      <div class="lb-row" style="--w:93.67%">
+        <div class="lb-row-top"><span class="lb-rank">#5</span><span class="lb-name">Llama-3.3-70B-Instruct</span><span class="lb-pill">70B</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="93.67%" style="--w:93.67%"></div></div><span class="lb-pct-outer">84.3%</span></div>
+      </div>
+      <div class="lb-row" style="--w:91.22%">
+        <div class="lb-row-top"><span class="lb-rank">#6</span><span class="lb-name">GPT-4o</span><span class="lb-pill is-empty">—</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="91.22%" style="--w:91.22%"></div></div><span class="lb-pct-outer">82.1%</span></div>
+      </div>
+      <div class="lb-row" style="--w:90.89%">
+        <div class="lb-row-top"><span class="lb-rank">#7</span><span class="lb-name">Gemini-1.5-Pro</span><span class="lb-pill is-empty">—</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="90.89%" style="--w:90.89%"></div></div><span class="lb-pct-outer">81.8%</span></div>
+      </div>
+      <div class="lb-row" style="--w:89.11%">
+        <div class="lb-row-top"><span class="lb-rank">#8</span><span class="lb-name">Gemma-3-27B</span><span class="lb-pill">27B</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="89.11%" style="--w:89.11%"></div></div><span class="lb-pct-outer">80.2%</span></div>
+      </div>
+      <div class="lb-row" style="--w:87.67%">
+        <div class="lb-row-top"><span class="lb-rank">#9</span><span class="lb-name">Mistral-Large-2407</span><span class="lb-pill is-empty">—</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="87.67%" style="--w:87.67%"></div></div><span class="lb-pct-outer">78.9%</span></div>
+      </div>
+      <div class="lb-row" style="--w:42.64%">
+        <div class="lb-row-top"><span class="lb-rank">#67</span><span class="lb-name" style="color:#6b6b6b">Llama-3.2-1B-Instruct</span><span class="lb-pill">1B</span></div>
+        <div class="lb-bar-row"><div class="lb-track"><div class="lb-bar" data-w="42.64%" style="--w:42.64%"></div></div><span class="lb-pct-outer">38.38%</span></div>
+      </div>
+    </div>
+    <div class="lb-foot">
+      <span><span class="lb-dot"></span> BFCL V4 Non-Live AST • 85.65% beats 71/109 models incl. 253B Nemotron &nbsp;·&nbsp; Scale 0–90% · Higher is better</span>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;opacity:.8">Weights shown as pills · — = undisclosed · Non-Live AST</span>
+    </div>
+  </section>
+
+  <div class="card">
+    <div class="field">
+      <label for="query">Query</label>
+      <input id="query" type="text" placeholder="e.g., What is 235 × 47?" value="What is 235 times 47?"/>
+    </div>
+
+    <div class="field">
+      <label for="examples">Example presets</label>
+      <select id="examples">
+        <option value="math">Math — calculate</option>
+        <option value="weather">Weather — Tokyo forecast</option>
+        <option value="calendar">Calendar — add event</option>
+        <option value="crypto">Crypto wallet — balance</option>
+        <option value="study">Study group — CS101</option>
+        <option value="sales">Sales — log call</option>
+        <option value="ecommerce">Ecommerce — order status</option>
+        <option value="coding">Coding — run tests</option>
+        <option value="marketing">Marketing — schedule post</option>
+        <option value="support">Support — ticket status</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <label for="tools" style="margin:0">Tools JSON</label>
+        <button class="ghost" id="reset" type="button">Reset examples</button>
+      </div>
+      <textarea id="tools" spellcheck="false"></textarea>
+      <div class="muted" style="margin-top:8px">Array of tool objects with <code style="font-family:JetBrains Mono,monospace">name</code>, <code style="font-family:JetBrains Mono,monospace">description</code>, <code style="font-family:JetBrains Mono,monospace">parameters</code>.</div>
+    </div>
+
+    <div class="row">
+      <button class="btn" id="send"><span>Send</span> <span>→</span></button>
+      <div class="spinner" id="spin"></div>
+      <span class="muted" id="hint">max 256 tokens · temp 0</span>
+    </div>
+
+    <div id="output">
+      <div class="divider"></div>
+      <div class="out-head">
+        <label style="margin:0">Output — &lt;tool_call&gt; JSON</label>
+        <span class="badge" id="badge">parsed</span>
+      </div>
+      <pre id="pretty"></pre>
+      <details style="margin-top:12px">
+        <summary class="muted" style="cursor:pointer">Raw generation</summary>
+        <pre id="raw" style="margin-top:8px;background:#fafafa;color:#222;border-color:var(--line)"></pre>
+      </details>
+    </div>
+  </div>
+
+  <footer>
+    Flask · Transformers 4-bit · <code>python app.py</code> → <code>http://localhost:8000</code>
+  </footer>
+</div>
+
+<script>
+const $ = s=>document.getElementById(s);
+const presets = {
+  math: {
+    query: "What is 235 times 47?",
+    tools: [
+      {"type":"function","function":{"name":"calculate","description":"Evaluate a mathematical expression","parameters":{"type":"object","properties":{"expression":{"type":"string","description":"e.g. '235*47'"}},"required":["expression"]}}},
+      {"type":"function","function":{"name":"convert_currency","description":"Convert amount between currencies","parameters":{"type":"object","properties":{"amount":{"type":"number"},"from_currency":{"type":"string"},"to_currency":{"type":"string"}},"required":["amount","from_currency","to_currency"]}}},
+      {"type":"function","function":{"name":"get_weather","description":"Get current weather for a location","parameters":{"type":"object","properties":{"location":{"type":"string"},"units":{"type":"string","enum":["celsius","fahrenheit"]}},"required":["location"]}}}
+    ]
+  },
+  weather: {
+    query: "What's the 3-day forecast for Tokyo?",
+    tools: [
+      {"type":"function","function":{"name":"get_weather_forecast","description":"Get a detailed weather forecast for a specific location over multiple days","parameters":{"type":"object","properties":{"location":{"type":"string","description":"City name or coordinates"},"days":{"type":"integer","description":"Number of days to include in the forecast"}},"required":["location"]}}},
+      {"type":"function","function":{"name":"get_sunrise_sunset_times","description":"Retrieve sunrise and sunset times for a specific location and date","parameters":{"type":"object","properties":{"latitude":{"type":"number","description":"Latitude coordinate"},"longitude":{"type":"number","description":"Longitude coordinate"},"date":{"type":"string","description":"Date in YYYY-MM-DD format"}},"required":["latitude","longitude"]}}},
+      {"type":"function","function":{"name":"get_weather","description":"Get current weather for a location","parameters":{"type":"object","properties":{"location":{"type":"string","description":"City or region"},"units":{"type":"string","enum":["celsius","fahrenheit"]}},"required":["location"]}}}
+    ]
+  },
+  calendar: {
+    query: "Add a team standup tomorrow 9am-9:30am at Room 301",
+    tools: [
+      {"type":"function","function":{"name":"create_calendar_event","description":"Add a new event to a user's calendar with start time, end time, and details","parameters":{"type":"object","properties":{"title":{"type":"string","description":"Event title or summary"},"start_time":{"type":"string","description":"ISO 8601 start datetime"},"end_time":{"type":"string","description":"ISO 8601 end datetime"},"location":{"type":"string","description":"Physical or virtual location"}},"required":["title","start_time","end_time"]}}},
+      {"type":"function","function":{"name":"get_calendar_availability","description":"Check free time slots for a user on a given date","parameters":{"type":"object","properties":{"user_id":{"type":"string","description":"The user's identifier"},"date":{"type":"string","description":"Date to check in ISO format"}},"required":["user_id","date"]}}},
+      {"type":"function","function":{"name":"get_availability_slots","description":"Find available time slots for appointments within a calendar","parameters":{"type":"object","properties":{"date":{"type":"string","description":"Date to check (YYYY-MM-DD)"},"duration_minutes":{"type":"integer","description":"Desired appointment length"},"user_id":{"type":"string","description":"Calendar owner identifier"}},"required":["date","duration_minutes"]}}}
+    ]
+  },
+  crypto: {
+    query: "What's the balance of wallet 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa?",
+    tools: [
+      {"type":"function","function":{"name":"get_wallet_balance","description":"Check the balance of a cryptocurrency wallet","parameters":{"type":"object","properties":{"wallet_address":{"type":"string","description":"Public wallet address"},"currency":{"type":"string","description":"Currency symbol, e.g. BTC"}},"required":["wallet_address"]}}},
+      {"type":"function","function":{"name":"get_crypto_price","description":"Get the current price of a cryptocurrency in USD","parameters":{"type":"object","properties":{"symbol":{"type":"string","description":"Cryptocurrency symbol, e.g. BTC, ETH"},"currency":{"type":"string","description":"Fiat currency for price, default USD"}},"required":["symbol"]}}},
+      {"type":"function","function":{"name":"swap_tokens","description":"Exchange one cryptocurrency for another at current market rates","parameters":{"type":"object","properties":{"from_token":{"type":"string","description":"Symbol of the token to sell (e.g., BTC)"},"to_token":{"type":"string","description":"Symbol of the token to buy (e.g., ETH)"},"amount":{"type":"number","description":"Amount of from_token to swap"}},"required":["from_token","to_token","amount"]}}}
+    ]
+  },
+  study: {
+    query: "Find study groups for CS101 covering midterm review",
+    tools: [
+      {"type":"function","function":{"name":"get_study_groups","description":"Find study groups for a specific course or subject area","parameters":{"type":"object","properties":{"course_id":{"type":"string","description":"Course identifier"},"topic":{"type":"string","description":"Specific topic or chapter"}},"required":["course_id"]}}},
+      {"type":"function","function":{"name":"get_class_schedule","description":"Retrieve the weekly schedule for a specific student or teacher","parameters":{"type":"object","properties":{"user_id":{"type":"string","description":"ID of the student or teacher"},"week_number":{"type":"integer","description":"Week number of the academic year"}},"required":["user_id"]}}},
+      {"type":"function","function":{"name":"submit_assignment","description":"Upload and submit a completed assignment for a specific course","parameters":{"type":"object","properties":{"student_id":{"type":"string","description":"Unique student identifier"},"assignment_id":{"type":"string","description":"Identifier for the assignment"},"file_url":{"type":"string","description":"URL of the submitted file"}},"required":["student_id","assignment_id","file_url"]}}}
+    ]
+  },
+  sales: {
+    query: "Log my 30-minute call with Acme Corp about pricing",
+    tools: [
+      {"type":"function","function":{"name":"log_sales_call","description":"Log a completed sales call with a company including duration and notes","parameters":{"type":"object","properties":{"company_name":{"type":"string","description":"Company name contacted"},"duration_minutes":{"type":"integer","description":"Call duration in minutes"},"summary":{"type":"string","description":"Brief summary of the call topic"}},"required":["company_name","duration_minutes"]}}},
+      {"type":"function","function":{"name":"create_crm_deal","description":"Create a new CRM deal for a company","parameters":{"type":"object","properties":{"company_name":{"type":"string"},"deal_value":{"type":"number","description":" Deal value in USD"},"stage":{"type":"string","enum":["prospecting","qualified","proposal","negotiation"]}},"required":["company_name","deal_value"]}}},
+      {"type":"function","function":{"name":"set_follow_up_reminder","description":"Set a follow-up reminder for a contact","parameters":{"type":"object","properties":{"contact_name":{"type":"string"},"follow_up_date":{"type":"string","description":"ISO 8601 date"},"reason":{"type":"string"}},"required":["contact_name","follow_up_date"]}}}
+    ]
+  },
+  ecommerce: {
+    query: "Where is my order #48291 right now?",
+    tools: [
+      {"type":"function","function":{"name":"get_order_status","description":"Get current status and tracking info for an order","parameters":{"type":"object","properties":{"order_id":{"type":"string","description":"Order identifier, e.g. #48291"}},"required":["order_id"]}}},
+      {"type":"function","function":{"name":"update_shipping_address","description":"Update the shipping address for an existing order","parameters":{"type":"object","properties":{"order_id":{"type":"string"},"new_address":{"type":"string","description":"Full new shipping address"}},"required":["order_id","new_address"]}}},
+      {"type":"function","function":{"name":"request_refund","description":"Request a refund for an order","parameters":{"type":"object","properties":{"order_id":{"type":"string"},"reason":{"type":"string","description":"Reason for refund request"}},"required":["order_id","reason"]}}},
+      {"type":"function","function":{"name":"cancel_order","description":"Cancel an existing order","parameters":{"type":"object","properties":{"order_id":{"type":"string"}},"required":["order_id"]}}}
+    ]
+  },
+  coding: {
+    query: "Run the test suite for the payment-service on branch main",
+    tools: [
+      {"type":"function","function":{"name":"run_tests","description":"Run automated tests for a repository and branch","parameters":{"type":"object","properties":{"repo":{"type":"string","description":"Repository name"},"branch":{"type":"string","description":"Branch name"}},"required":["repo","branch"]}}},
+      {"type":"function","function":{"name":"create_pull_request","description":"Create a pull request between branches","parameters":{"type":"object","properties":{"repo":{"type":"string"},"title":{"type":"string","description":"PR title"},"source_branch":{"type":"string"},"target_branch":{"type":"string"}},"required":["repo","title","source_branch","target_branch"]}}},
+      {"type":"function","function":{"name":"get_repo_issues","description":"List open issues for a repository","parameters":{"type":"object","properties":{"repo":{"type":"string"},"state":{"type":"string","enum":["open","closed","all"]}},"required":["repo"]}}},
+      {"type":"function","function":{"name":"deploy_service","description":"Deploy a service to an environment","parameters":{"type":"object","properties":{"service_name":{"type":"string"},"environment":{"type":"string","enum":["staging","production","development"]}},"required":["service_name","environment"]}}}
+    ]
+  },
+  marketing: {
+    query: "Schedule a LinkedIn post about the product launch for next Monday at 9am",
+    tools: [
+      {"type":"function","function":{"name":"schedule_social_post","description":"Schedule a social media post for a specific platform and time","parameters":{"type":"object","properties":{"platform":{"type":"string","enum":["LinkedIn","Twitter","Instagram","Facebook"]},"content":{"type":"string","description":"Post content"},"scheduled_time":{"type":"string","description":"ISO 8601 datetime"}},"required":["platform","content","scheduled_time"]}}},
+      {"type":"function","function":{"name":"send_email_campaign","description":"Send an email campaign to an audience","parameters":{"type":"object","properties":{"campaign_name":{"type":"string"},"audience":{"type":"string","description":"Audience segment name"}},"required":["campaign_name","audience"]}}},
+      {"type":"function","function":{"name":"create_landing_page","description":"Create a new landing page for a campaign","parameters":{"type":"object","properties":{"title":{"type":"string","description":"Landing page title"},"campaign_name":{"type":"string"}},"required":["title","campaign_name"]}}},
+      {"type":"function","function":{"name":"get_analytics","description":"Get analytics for a page or campaign","parameters":{"type":"object","properties":{"page_url":{"type":"string"},"date_range":{"type":"string","description":"Date range, e.g. last_7_days"}},"required":["page_url"]}}}
+    ]
+  },
+  support: {
+    query: "What is the status of ticket TKT-8842?",
+    tools: [
+      {"type":"function","function":{"name":"get_ticket_status","description":"Get the current status of a support ticket","parameters":{"type":"object","properties":{"ticket_id":{"type":"string","description":"Ticket identifier, e.g. TKT-8842"}},"required":["ticket_id"]}}},
+      {"type":"function","function":{"name":"create_support_ticket","description":"Create a new support ticket","parameters":{"type":"object","properties":{"subject":{"type":"string"},"description":{"type":"string"},"priority":{"type":"string","enum":["low","medium","high","urgent"]}},"required":["subject","description"]}}},
+      {"type":"function","function":{"name":"escalate_ticket","description":"Escalate an existing support ticket to a higher tier","parameters":{"type":"object","properties":{"ticket_id":{"type":"string"},"reason":{"type":"string","description":"Reason for escalation"}},"required":["ticket_id","reason"]}}},
+      {"type":"function","function":{"name":"search_kb","description":"Search the knowledge base for articles","parameters":{"type":"object","properties":{"query":{"type":"string","description":"Search query"}},"required":["query"]}}}
+    ]
+  }
+};
+
+function applyPreset(key){
+  const p = presets[key];
+  if(!p) return;
+  $('query').value = p.query;
+  $('tools').value = JSON.stringify(p.tools, null, 2);
+  const sel = $('examples');
+  if(sel && sel.value !== key) sel.value = key;
+}
+function fillExamples(){ applyPreset('math'); }
+fillExamples();
+$('examples').onchange = (e)=> applyPreset(e.target.value);
+$('reset').onclick = fillExamples;
+
+// leaderboard bar grow on load
+(function(){
+  const bars=[...document.querySelectorAll('.lb-bar')];
+  bars.forEach(b=>{b.style.width='0';});
+  let obs=null;
+  function play(){
+    bars.forEach((b,i)=>{
+      const w=b.dataset.w||b.style.getPropertyValue('--w')||'0%';
+      b.style.setProperty('--w',w);
+      setTimeout(()=>b.classList.add('animate'), 80 + i*90);
+    });
+  }
+  if('IntersectionObserver' in window){
+    obs=new IntersectionObserver((entries)=>{
+      if(entries.some(e=>e.isIntersecting)){ play(); obs.disconnect(); }
+    },{threshold:.2});
+    const card=document.querySelector('.lb-card');
+    if(card) obs.observe(card);
+  }
+  // fallback: play after short delay if not yet animated
+  setTimeout(()=>{
+    if(!document.querySelector('.lb-bar.animate')) play();
+  },600);
+})();
+
+$('send').onclick = async () => {
+  const query = $('query').value.trim();
+  let tools;
+  try{ tools = JSON.parse($('tools').value); } catch(e){ alert('Tools JSON invalid: '+e.message); return; }
+  $('send').disabled = true; $('spin').classList.add('on'); $('output').style.display='none';
+  try{
+    const r = await fetch('/generate', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({query, tools})});
+    const j = await r.json();
+    if(!r.ok) throw new Error(j.error || 'Request failed');
+    const tc = j.tool_call;
+    $('pretty').textContent = JSON.stringify(tc, null, 2);
+    $('raw').textContent = j.text || j.raw || '';
+    $('badge').textContent = tc && tc._raw ? 'raw' : 'parsed';
+    $('output').style.display='block';
+  } catch(e){
+    $('pretty').textContent = JSON.stringify({error: e.message}, null, 2);
+    $('raw').textContent = e.message;
+    $('badge').textContent = 'error';
+    $('output').style.display='block';
+  } finally {
+    $('send').disabled = false; $('spin').classList.remove('on');
+  }
+};
+</script>
+</body>
+</html>

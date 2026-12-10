@@ -1,0 +1,100 @@
+{"id": "simple_java_0", "result": "[GeometryPresentation.createPresentation(controller=\"mapController\", parent=\"mapArea\")]<|im_end|>"}
+{"id": "simple_java_1", "result": "[SQLCompletionAnalyzer.makeProposalsFromObject(object=\"Customers\", useShortName=\"true\", params=\"{\\\"limit\\\": \\\"50\\\", \\\"schema_filter\\\": \\\"public\\\"}\")]<|im_end|>"}
+{"id": "simple_java_10", "result": "[func_name1(launcher='/usr/local/bin/dbeaver', name='DBeaverLauncher')]<|im_end|>"}
+{"id": "simple_java_11", "result": "[getRegistryPolicyValue(root=\"WinReg\", property=\"EnableExtensions\")]<|im_end|>"}
+{"id": "simple_java_12", "result": "[ExasolExecutionContext.setCurrentSchema(monitor=progressMonitor, schemaName='AnalyticsDB')]<|im_end|>"}
+{"id": "simple_java_13", "result": "[AltibaseGrantee.prepareObjectsStatement(session=\"jdbc:altibase://localhost/system\", owner=\"'JohnDoe'\")]<|im_end|>"}
+{"id": "simple_java_14", "result": "[FunGameBase.finish(layout=\"gameLayout\", success=\"true\")]<|im_end|>"}
+{"id": "simple_java_15", "result": "[decode(input=\"imageInputStream\", out=\"imageOutputStream\")]<|im_end|>"}
+{"id": "simple_java_16", "result": "[InsnDecoder.invokePolymorphic(insn=\"InstructionData\", isRange=\"true\")]<|im_end|>"}
+{"id": "simple_java_17", "result": "[{\"name\": \"GenericTypesVisitor.attachGenericTypesInfo\", \"parameters\": {\"mth\": \"initMethod\", \"insn\": \"newConstructorInsn\"}}]<|im_end|>"}
+{"id": "simple_java_18", "result": "[SysRoleController.queryPageRoleCount(pageNo=\"3\", pageSize=\"20\")]<|im_end|>"}
+{"id": "simple_java_19", "result": "[PersonController.personal(model=json.dumps(webModel), request=userRequest)]<|im_end|>"}
+{"id": "simple_java_2", "result": "[FireBirdUtils.getViewSourceWithHeader(monitor=\"dbMonitor\", view=\"EmployeeView\", source='SELECT * FROM Employee WHERE status = \\'active\\'')]<|im_end|>"}
+{"id": "simple_java_20", "result": "[{\"name\": \"HbaseAdapter.updateConfig\", \"parameters\": {\"fileName\": \"user-mapping.yml\", \"config\": \"newMappingConfig\"}}]<|im_end|>"}
+{"id": "simple_java_21", "result": "[SessionHandler.exceptionCaught(ctx=\"nettyChannelContext\", e=\"something goes wrong with channel\")]<|im_end|>"}
+{"id": "simple_java_22", "result": "[updateNewStatus(ids=\"[\"101\", \"202\", \"303\"]\", newStatus=\"2\")]<|im_end|>"}
+{"id": "simple_java_23", "result": "[ getSmsHomeNewProductServiceImpl(list=({\"productName\": \"LED TV\", \"recommendationStatus\": \"1\", \"pageSize\": \"20\", \"pageNum\": \"3\"}))]<|im_end|>"}
+{"id": "simple_java_24", "result": "[updateProductCategories(showStatus=\"0\", ids=\"101,102,103\")]<|im_end|>"}
+{"id": "simple_java_25", "result": "[updateSort(id=\"42\", sort=\"5\")]<|im_end|>"}
+{"id": "simple_java_26", "result": "[prepareCall(sql=\"CALL totalSales(?);\", resultSetType=\"ResultSet.TYPE_SCROLL_INSENSITIVE\", concurrency=\"ResultSet.CONCUR_READ_ONLY\", holdability=\"ResultSet.HOLD_CURSORS_OVER_COMMIT\")]<|im_end|>"}
+{"id": "simple_java_27", "result": "[TwoSum.twoSum(nums='[2, 7, 11, 15]', target='9')]<|im_end|>"}
+{"id": "simple_java_28", "result": "[configStorage.dynamicCredentialsScheduledExecutorService(credentialsFile=\"es_credentials.properties\", credentialsRefreshInterval=\"30s\", basicCredentials='{\"username\":\"user\",\"password\":\"pass\"}')]<|im_end|>"}
+{"id": "simple_java_29", "result": "[propertyTransferredToCollectorBuilder(property='zipkin.collector.activemq.concurrency', value='10')]<|im_end|>"}
+{"id": "simple_java_3", "result": "[DB2Tablespace.resolveTablespaceReference(monitor=\"dbMonitor\", dataSource=\"db2DataSource\", reference=\"USERSPACE1\")]<|im_end|>"}
+{"id": "simple_java_30", "result": "[RedissonAsyncCache.putIfAbsent(key=\"answer\", value=\"42\")]<|im_end|>"}
+{"id": "simple_java_31", "result": "[RedissonRx.getQueue(name=\"taskQueue\", codec=\"jsonCodec\")]<|im_end|>"}
+{"id": "simple_java_32", "result": "[RedissonPermitExpirableSemaphore.tryAcquireAsync(waitTime=\"5000\", leaseTime=\"120SECONDS\")]<|im_end|>"}
+{"id": "simple_java_33", "result": "[RedissonMapCache.putOperationAsync(key=\"employee:1234\", value=\"John Doe\")]<|im_end|>"}
+{"id": "simple_java_34", "result": "[ServiceManager.newTimeout(task=\"cleanupTask\", delay=\"5\", unit=\"SECONDS\")]<|im_end|>"}
+{"id": "simple_java_35", "result": "[RedissonConnection.bitOp(op=\"AND\", destination=\"user:online:both\", keys=\"'user:online:today','user:online:yesterday'\")]<|im_end|>"}
+{"id": "simple_java_36", "result": "[ObjectMapEntryReplayDecoder.decode(parts='[\"userID\", 42, \"username\", \"johndoe\", \"isActive\", true]', state=processingState)]<|im_end|>"}
+{"id": "simple_java_37", "result": "[ConsoleAnnotator.annotate(context=\"jenkinsBuild\", text=buildOutput)]<|im_end|>"}
+{"id": "simple_java_38", "result": "[create_source_map_stub(filtered_source=\"{\"name\":\"John Smith\", \"age\":30, \"address\":{\"street\":\"123 Main St\", \"city\":\"Anytown\", \"zip\":\"12345\"}}\")]<|im_end|>"}
+{"id": "simple_java_39", "result": "[NodeIdConverter.format(event=\"logEvent\", toAppendTo=\"logBuilder\")]<|im_end|>"}
+{"id": "simple_java_4", "result": "[DB2ViewBaseDepCache.prepareObjectsStatement(session=\"jdbcSession\", db2ViewBase=\"HR.EmployeeView\")]<|im_end|>"}
+{"id": "simple_java_40", "result": "[RoutingNodesChangedObserver.shardInitialized(unassignedShard=\"shardA\", initializedShard=\"shardB\")]<|im_end|>"}
+{"id": "simple_java_41", "result": "[SearchHit.declareInnerHitsParseFields(parser=\"com.example.ElasticsearchObjectParser:inner_hits\")]<|im_end|>"}
+{"id": "simple_java_42", "result": "[TermQueryBuilderTests.termQuery(mapper=\"usernameField\", value=\"JohnDoe\", caseInsensitive=\"true\")]<|im_end|>"}
+{"id": "simple_java_43", "result": "[SecureMockMaker.createSpy(mockSettings=\"mockSettings\", mockHandler=\"mockHandler\", object=\"testObject\")]<|im_end|>"}
+{"id": "simple_java_44", "result": "[DesAPITest.init(crypt=\"DESede\", mode=\"CBC\", padding=\"PKCS5Padding\")]<|im_end|>"}
+{"id": "simple_java_45", "result": "[Basic.checkSizes(environ=\"envVariables\", size=\"5\")]<|im_end|>"}
+{"id": "simple_java_46", "result": "[MethodInvokeTest(csm=csmInstance, expected=\"MyExpectedClass.class\")]<|im_end|>"}
+{"id": "simple_java_47", "result": "[format(name='CERTIFICATE', value=\"JVBERi0xLjQKMA4TCB9w==\\n\\n-----BEGIN CERTIFICATE-----\\nMIIFdTCCBF2gAwIBAgISESGmwwDgYDVQQdICErZW5jbG91ZCBEZXZpXzIwMTExMjE1NTEyMDUxCjExMQowDgYDVQQhEWRldm9sbGVfaW5kMRkwEwYDVQQcF1RpbmdPcmllbGxlIEluY"}
+{"id": "simple_java_48", "result": "[CookieHeaderTest.create(sa=\"InetSocketAddress(192.168.1.10, 8080)\", sslContext=\"testSSLContext\")]<|im_end|>"}
+{"id": "simple_java_49", "result": "[Http2TestExchangeImpl.sendResponseHeaders(rCode=\"404\", responseLength=\"1500\")]<|im_end|>"}
+{"id": "simple_java_5", "result": "[PlainTextPresentation.createPresentation(controller=\"dataController\", parent=\"compositeParent\")]<|im_end|>"}
+{"id": "simple_java_50", "result": "[TransformIndexerStateTests.deleteByQueryRequest(deleteQueryRequest=(\"{\\\"query\\\": {\\\"match\\\": {\\\"field\\\": \\\"value\\\"}}}\", responseListener=testListener))]<|im_end|>"}
+{"id": "simple_java_51", "result": "[CCRUsageTransportAction.masterOperation(task=\"get_ccr_usage_stats\", request=\"{\"ccr_feature\": {\"follower_indices\": true, \"auto_follow_patterns\": true}}, state=\"green\", listener=\"java.util.function.Consumer<IndexStatistics>\")]<|im_end|>"}
+{"id": "simple_java_52", "result": "[getChildren(node=\"SAMLAssertionNode\", node_type=\"com.saml.xml.Element\")]<|im_end|>"}
+{"id": "simple_java_53", "result": "[ VotingOnlyNodePlugin.fullMasterWithOlderState(localAcceptedTerm=\"42\", localAcceptedVersion=\"7\")]<|im_end|>"}
+{"id": "simple_java_54", "result": "[AbstractTransportSearchableSnapshotsAction.shardOperation(request=snapshotRequest, shardRouting=shardRouteInfo, task=snapshotTask, listener=operationListener)]<|im_end|>"}
+{"id": "simple_java_55", "result": "[CreateNewSearchableSnapshotDirectory(repositories=\"repositoriesService\", cache=\"cacheService\", indexSettings=\"indexSettingsForLogs\", shardPath=\"/data/nodes/0/indices/logs/5\", currentTimeNanos=\"currentTimeNanos\", threadPool=\"threadPool\", blobStoreCacheService=\"blobStoreCacheService\", sharedBlobCacheService=\"sharedBlobCacheService\")]<|im_end|>"}
+{"id": "simple_java_56", "result": "[CCSDuelIT.parseEntity(entity=\"HTTP/1.1 200 OK\\r\\nContent-Type: application/json\\r\\n\\r\\n{\\\"message\\\": \\\"Hello, world!\\\", \\\"status\\\": \\\"success\\\"}\", entityParser=\"org.elasticsearch.common.xcontent.json.JsonXContent.responseParser\", parserConfig=\"defaultParserConfig\")]<|im_end|>"}
+{"id": "simple_java_57", "result": "[Booleans.parseBooleanLenient(value=\"yes\", defaultValue=False)]<|im_end|>"}
+{"id": "simple_java_58", "result": "[{\"name\":\"XContentBuilder.map\", \"parameters\":{\"values\":\"{\\\"name\\\":\\\"John Doe\\\",\\\"age\\\":30,\\\"email\\\":\\\"john.doe@example.com\\\"}\", \"ensureNoSelfReferences\":\"true\", \"writeStartAndEndHeaders\":\"true\"}]}<|im_end|>"}
+{"id": "simple_java_59", "result": "[TruncateTranslogAction.execute(terminal=\"System.out\", shardPath=\"/var/data/elasticsearch/nodes/0/indices/1shard\", indexDirectory=\"/var/data/elasticsearch/nodes/0/indices/1shard/index\")]<|im_end|>"}
+{"id": "simple_java_6", "result": "[SpreadsheetPresentation.refreshData(refreshMetadata=\"true\", append=\"false\", keepState=\"true\")]<|im_end|>"}
+{"id": "simple_java_60", "result": "[{\"name\": \"NestedQueryBuilder.doBuild\", \"parameters\": {\"parentSearchContext\": \"mainSearchContext\", \"innerHitsContext\": \"hitsContext\", \"nestedPath\": \"user.address\", \"ignoreUnmapped\": false}}]<|im_end|>"}
+{"id": "simple_java_61", "result": "[ScoreFunctionBuilders.exponentialDecayFunction(fieldName=\"timestamp\", origin=\"now\", scale=\"10d\", offset=\"2d\", decay=\"0.5\")]<|im_end|>"}
+{"id": "simple_java_62", "result": "[dvRangeQuery(field=\"temperature\", queryType=\"FLOAT\", from=\"20.5\", to=\"30.0\", includeFrom=\"true\", includeTo=\"false\")]<|im_end|>"}
+{"id": "simple_java_63", "result": "[withinQuery(field=\"age\", from=\"30\", to=\"40\", includeFrom=\"true\", includeTo=\"false\")]<|im_end|>"}
+{"id": "simple_java_64", "result": "[DateScriptFieldType.createFieldType(name=\"timestamp\", factory=\"dateFactory\", script=\"dateScript\", meta={\"format\": \"epoch_millis\"}, onScriptError=\"FAIL\")]<|im_end|>"}
+{"id": "simple_java_65", "result": "[RootObjectMapper.doXContent(builder=\"com.example.XContentBuilder\", params=\"[\\\"includeDefaults\\\":\\\"true\\\", \\\"dynamicDateFormats\\\":null, \\\"dynamicTemplates\\\":null, \\\"dateDetection\\\":\\\"true\\\", \\\"numericDetection\\\":\\\"true\\\"]\")]<|im_end|>"}
+{"id": "simple_java_66", "result": "[CompositeRuntimeField.createChildRuntimeField(parserContext=\"mappingParserContext\", parent=\"compositeField1\", parentScriptFactory=\"compositeScriptFactory\", onScriptError=\"IGNORE\")]<|im_end|>"}
+{"id": "simple_java_67", "result": "[MacDmgBundler.prepareDMGSetupScript(appLocation=\"/Applications/PhotoEditor.app\", params=\"{\\\"background\\\":\\\"/Resources/background.jpg\\\", \\\"volume_url\\\": \\\"https://example.com/volume\\\", \\\"install_dir\\\": \\\"/Applications/\\\", \\\"executable\\\": \\\"photoeditor.app\\\"}\")]<|im_end|>"}
+{"id": "simple_java_68", "result": "[MacBaseInstallerBundler.validateAppImageAndBundeler(params={'application_image': '/Applications/MyApp.app', 'application_name': 'MyApp'})]<|im_end|>"}
+{"id": "simple_java_69", "result": "[DurationImpl.alignSigns(buf=\"[-30L, -45D, 60S, 90M, -75H]\", start=\"2\", end=\"5\")]<|im_end|>"}
+{"id": "simple_java_7", "result": "[efs_ni_resource.copy(destination=\"/backup/data.txt\", force=\"true\", monitor=\"progressTracker\")]<|im_end|>"}
+{"id": "simple_java_70", "result": "[XMLNamespaceBinder.endElement(element=\"{http://www.example.com}item\", augs=\"augmentations\")]<|im_end|>"}
+{"id": "simple_java_71", "result": "[CoroutineManager.co_exit_to(arg_object=\"resultData\", thisCoroutine=\"5\", toCoroutine=\"10\")]<|im_end|>"}
+{"id": "simple_java_72", "result": "None of the available functions can directly handle XML serialization or append content to a text stream.<|im_end|>"}
+{"id": "simple_java_73", "result": "[getEncodingInfo(encoding=\"UTF-8\", allowJavaNames=\"true\")]<|im_end|>"}
+{"id": "simple_java_74", "result": "[BaseMarkupSerializer.surrogates(high=\"55357\", low=\"56832\", inContent=\"false\")]<|im_end|>"}
+{"id": "simple_java_75", "result": "[jdk_xml_features(feature='XML_SECURITY', sys_property='enableXmlSecurityFeature')]<|im_end|>"}
+{"id": "simple_java_76", "result": "[Intro.step(w=\"800\", h=\"600\")]<|im_end|>"}
+{"id": "simple_java_77", "result": "[JndiLoginModule.verifyPassword(encryptedPassword=\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\", password=\"P!ssw0rd!\")]<|im_end|>"}
+{"id": "simple_java_78", "result": "[OptionSpecBuilder.dependent=\"output-format\" otherDependents=\"quiet,verbose\"]]<|im_end|>"}
+{"id": "simple_java_79", "result": "[resolveEntity(publicid: '1234', sysId: 'http://astro.com/stylesheets/toptemplate')]<|im_end|>"}
+{"id": "simple_java_8", "result": "[efsnioputcontents(source=fileStream, force='true', keepHistory='false', monitor='null')]<|im_end|>"}
+{"id": "simple_java_80", "result": "[RegexConstraint.initIRPattern(category=\"org.graphql.schema.type.GraphQlFailureMessage\", ruleIdx=\"42\")]<|im_end|>"}
+{"id": "simple_java_81", "result": "[TestObjectGraphAfterGC(testcaseData=\"humongous-test-case.json\", doGC=\"[System.gc()]\", checker=\"[System.identityHashMap]()\", gcLogName=\"'gc-analysis.log'\", shouldContain=\"'GC pause'\".contains(\"OutOfMemoryError\")])<|im_end|>"}
+{"id": "simple_java_82", "result": "[{\"name\": \"clear001a.runIt\", \"parameters\": {\"args\": \"[\\\"testArg1\\\", \\\"testArg2\\\"]\", \"out\": \"System.out\"}}]<|im_end|>"}
+{"id": "simple_java_83", "result": "[thrcputime002.runIt(argv=\"-waitTime,120\", out=\"System.out\")]<|im_end|>"}
+{"id": "simple_java_84", "result": "[checkInnerFields(redefCls=\"myRedefClass\", expValue=\"100\")]<|im_end|>"}
+{"id": "simple_java_85", "result": "[runIt(argv=\"/path/to/classes\", out=\"logStream\", oldClassValue=\"12345L\", newClassValue=\"54321L\")]<|im_end|>"}
+{"id": "simple_java_86", "result": "[argumenttypes001.argv=['-v', '--no-strict'], argumenttypes001.out='debugOutput']<|im_end|>"}
+{"id": "simple_java_87", "result": "[settingVMDeathRequest(suspendPolicy=\"EVENT_THREAD\", property=\"testProperty=deathEvent001\")]<|im_end|>"}
+{"id": "simple_java_88", "result": "[filter_s002.setting22MethodEntryRequest(thread=\"mainThread\", testedClass=\"com.example.MainClass\", suspendPolicy=\"EventRequest.SUSPEND_ALL\", property=\"testProperty\")]<|im_end|>"}
+{"id": "simple_java_89", "result": "[runThis(argv=\"-waitTime 120\", out=\"testLogStream\")]<|im_end|>"}
+{"id": "simple_java_9", "result": "[writeMultiPoint(multiPoint=\"[(1,2),(3,4),(5,6)], xyzmMode='XYZ')]<|im_end|>"}
+{"id": "simple_java_90", "result": "[sourcepaths002.runIt(args=['-v', '-p'], out='System.out')]<|im_end|>"}
+{"id": "simple_java_91", "result": "[{\"name\": \"invokemethod007.runIt\", \"parameters\": {\"args\": [\"suspend\", \"log\"], \"out\": \"debugLog\"}}]<|im_end|>"}
+{"id": "simple_java_92", "result": "[findClassFile(name='com.example.MyClass', classPath='/usr/local/classes:/home/user/java/libs')]<|im_end|>"}
+{"id": "simple_java_93", "result": "[AbstractJarAgent.runJarAgent(options=\"trace log\", inst=\"appInstrumentation\")]<|im_end|>"}
+{"id": "simple_java_94", "result": "[NFILibrary.isMemberReadable(symbol=\"getVersion\")]<|im_end|>"}
+{"id": "simple_java_95", "result": "[ExportNodeTest.doGeneric(receiver=\"ExportInlinedObject1Instance\", argument=\"'HelloWorld'\", node=\"InlinableNodeInstance\", library=\"NodeLibraryInstance\")]<|im_end|>"}
+{"id": "simple_java_96", "result": "[InstrumentableProcessor.createCallConverter(converterMethod=\"convertValue\", frameParameterName=\"frameVar\", returnName=\"returnValueCode\")]<|im_end|>"}
+{"id": "simple_java_97", "result": "[generateIntrospectionInfo(clazz=\"NodeClass\", inlined=\"false\")]<|im_end|>"}
+{"id": "simple_java_98", "result": "[calculateProbability(trueCountLocal=\"150\", falseCountLocal=\"50\")]<|im_end|>"}
+{"id": "simple_java_99", "result": "[LibraryExport.createDelegate(factory=\"myFactory\", delegate=\"existingDelegate\")]<|im_end|>"}

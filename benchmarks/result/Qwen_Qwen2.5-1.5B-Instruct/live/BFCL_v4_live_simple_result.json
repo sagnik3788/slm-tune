@@ -1,0 +1,258 @@
+{"id": "live_simple_0-0-0", "result": "[get_user_info(user_id=7890,special=\"black\")]<|im_end|>"}
+{"id": "live_simple_1-1-0", "result": "[github_star(repos=\"ShishirPatil/gorilla,gorilla-llm/gorilla-cli\", aligned=True)]<|im_end|>"}
+{"id": "live_simple_10-3-6", "result": "[get_current_weather(location=\"Yosemite National Park, CA\", unit=\"celsius\")]<|im_end|>"}
+{"id": "live_simple_100-59-1", "result": "[connectBluetooth(device_name='JBL Flip 4')]<|im_end|>"}
+{"id": "live_simple_101-60-0", "result": "[askForSSID(prompt_message=\"Please enter the Wi-Fi network name you wish to connect to:\")]<|im_end|>"}
+{"id": "live_simple_102-61-0", "result": "[calculate_tax(purchase_amount=59.99, state=\"CA\")]<|im_end|>"}
+{"id": "live_simple_103-61-1", "result": "[calculate_tax(purchase_amount=999, state=\"CA\")]<|im_end|>"}
+{"id": "live_simple_104-61-2", "result": "[calculate_tax(purchase_amount=250, state=\"NY\")]<|im_end|>"}
+{"id": "live_simple_105-62-0", "result": "[classify(clean_hello=[\"link my account\", \"connect my accounts\"], faq_link_accounts_start=[])]<|im_end|>"}
+{"id": "live_simple_106-63-0", "result": "[record(acc_routing_start=['routing number for my main account'], activate_card_start=['activation instructions for my new debit card']), record(atm_finder_start=['closest ATM near downtown office'], auto_loan_payment_start=['payment due dates for my home equity loan']), record(cashier_check_start=['cashier's check for my recent purchase']), clean_goodbye_start=['Goodbye!'])]<|im_end|>"}
+{"id": "live_simple_107-64-0", "result": "[record(telephone_banking_queries=['How do I sign up for tele-banking services through the mobile app?', 'Can I sign up for telephone banking services?', 'Where can I find the application for telephone banking services?', 'I'm interested in opening a long term savings account. What options do you have?', 'Are any banks open in Sri Lanka right now?', 'Do you offer any special accounts for individuals looking to save for a home purchase or renovation?']), bank_hours_queries=['What are the bank branch hours in Sri Lanka?', 'When are any banks open in Thailand today?'], account_descriptions_queries=['What are the differences"}
+{"id": "live_simple_108-65-0", "result": "[record(money_movement_start=['outgoing wire transfers'], get_transactions_start=['all transactions', 'transfers', 'withdrawals', 'check transactions'], credit_limit_increase_start=[], faq_link_accounts_start=[])]<|im_end|>"}
+{"id": "live_simple_109-66-0", "result": "[record(faq_auto_withdraw_start=[\"Benefits of automatic withdrawals\", \"How to set up automatic transfers\", \"When will my funds be available?\"], pma_income_requirements_start=[\"What income sources to consider\", \"Impact of side jobs on loan eligibility\"], payment_information_start=[], outofscope=[])]<|im_end|>"}
+{"id": "live_simple_11-3-7", "result": "[get_current_weather(location=\"Naples, FL\")]<|im_end|>"}
+{"id": "live_simple_110-67-0", "result": "[outofscope]<|im_end|>"}
+{"id": "live_simple_111-67-1", "result": "[record(queries=['What is my balance?', 'Tell me my available balance, please', 'What is my current available balance?', 'Where is the closest ATM to my current location?', 'Find ATM for immediate cash needs', 'Please provide my current account balance', 'Show me my balance information.', 'What is the balance in my account at this moment?', 'How much money is in my account?'], intents=['balance_query', 'find_atm', 'current_balance', 'emergency_find_atm', 'account_balance', 'balance_info', 'balance_check', 'balance', 'cash_available'])]<|im_end|>"}
+{"id": "live_simple_112-68-0", "result": "[record(query='what is the weather like')]<|im_end|>"}
+{"id": "live_simple_113-69-0", "result": "[calculate_dynamic_pricing(geolocation=\"34.0522,-118.2437\", base_price=100, minimum_price=90)]<|im_end|>"}
+{"id": "live_simple_114-70-0", "result": "[update_user_profile(user_id=12345, profile_data={\"email\": \"john.doe@example.com\", \"age\": 30})]<|im_end|>"}
+{"id": "live_simple_115-71-0", "result": "[calculate_sum(number1=133, number2=34)]<|im_end|>"}
+{"id": "live_simple_116-72-0", "result": "[sum_numbers(numbers_list=[133.0, 34.0])]<|im_end|>"}
+{"id": "live_simple_117-73-0", "result": "[reverse_input(input_value=\"hi\")]<|im_end|>"}
+{"id": "live_simple_118-74-0", "result": "[get_temperature(units=\"Celsius\", location=\"Hyderabad, India\")]<|im_end|>"}
+{"id": "live_simple_119-75-0", "result": "[GetPrimeMinisters(countries=[\"Australia\", \"Canada\", \"India\"])]<|im_end|>"}
+{"id": "live_simple_12-3-8", "result": "[get_current_weather(location=\"New York, NY\", unit=\"celsius\")]<|im_end|>"}
+{"id": "live_simple_120-76-0", "result": "[weather.forecast(location=\"Paris, France\", start_date=\"2023-04-03\", end_date=\"2023-04-05\", temperature_unit=\"Celsius\")]<|im_end|>"}
+{"id": "live_simple_121-77-0", "result": "[generate_chart(data_labels=['Software Engineer', 'Graphic Designer', 'Data Analyst', 'Sales Manager', 'Nurse'], data_values=[90000, 50000, 70000, 60000, 80000])]<|im_end|>"}
+{"id": "live_simple_122-78-0", "result": "[process_data(image_path=\"image.png\", question=\"generate with technically complex attention to detail a description of what you see\")]<|im_end|>"}
+{"id": "live_simple_123-79-0", "result": "[pipeline(image_path=\"http://www.thewowstyle.com/wp-content/uploads/2015/01/Home-Interior-Design-Hd-Wallpaper-Hd-Background-With-Simple-Staircase-And-Plasma-TV-Also-Nice-Laminate-Flooring-Ideas-With-Modern-Furniture-Interior-Minimalist-Design.jpg\", question=\"How does the arrangement of furniture contribute to the minimalist design of the interior?\")]<|im_end|>"}
+{"id": "live_simple_124-80-0", "result": "[get_tickets(customer='\u7ea2\u661f\u79d1\u6280', status='resolved', limit=10)]<|im_end|>"}
+{"id": "live_simple_125-81-0", "result": "[concat_strings(strings=['John', 'Doe'])]<|im_end|>"}
+{"id": "live_simple_126-82-0", "result": "[telemetry.flowrules.interfaceInfo.get(fabricName=\"Global-Fabric\", nodeId=1200, podId=3, interfaceType=\"ethernet\", infoType=\"status\")]<|im_end|>"}
+{"id": "live_simple_127-82-1", "result": "[telemetry.flowrules.interfaceInfo.get(fabricName=\"test-de\", nodeId=5, podId=1, interfaceType=\"ethernet\", infoType=\"status\")]<|im_end|>"}
+{"id": "live_simple_128-83-0", "result": "[requests.get(url=\"https://192.168.11.33/sedgeapi/v1/cisco-nir/api/api/telemetry/flowrules/nodes?fabricName=PEK-ACI\", version=\"3.1.0\")]<|im_end|>"}
+{"id": "live_simple_129-83-1", "result": "[requests.get(url=\"https://3.321.3232.2/sedgeapi/v1/cisco-nir/api/api/telemetry/flowrules/nodes?fabricName=fab-ed\")]<|im_end|>"}
+{"id": "live_simple_13-3-9", "result": "[get_current_weather(location=\"\u4e0a\u6d77\", unit=\"celsius\")]<|im_end|>"}
+{"id": "live_simple_130-84-0", "result": "[requests.get(url=\"https://192.120.45.67/sedgeapi/v1/cisco-nir/api/api/telemetry/flowrules/interfaceInfo\", params={\"fabricName\": \"Network1\", \"nodeId\": 12, \"podId\": 10, \"interfaceType\": \"ethernet\", \"infoType\": \"statistics\"})]<|im_end|>"}
+{"id": "live_simple_131-84-1", "result": "[{\"name\": \"requests.get\", \"parameters\": {\"url\": \"https://192.120.45.67/scedevices/nxos1/node-info?fabricName=Network1&nodeId=12&podId=10&interfaceType=Ethernet&infoType=Speed\"}}]<|im_end|>"}
+{"id": "live_simple_132-85-0", "result": "[get(url=\"https://example.com/device-connector-versions.json\")]<|im_end|>"}
+{"id": "live_simple_133-86-0", "result": "[func_name1(url='https://api.example.com/recommendations', params={'advisoryId': 'dac'})]<|im_end|>"}
+{"id": "live_simple_134-87-0", "result": "[requests.get(url='https://api.insights.com/groups', params={'limit': 20, 'sort': 'desc'})]<|im_end|>"}
+{"id": "live_simple_135-88-0", "result": "[requests.get(url=\"https://api.example.com/v1/data\", params={\"limit\": 50})]<|im_end|>"}
+{"id": "live_simple_136-89-0", "result": "[requests.get(url=\"https://192.168.1.1/api/v1/applications/topologies\", params={\"filter\": \"accountName:AcmeCorp AND applicationName:SalesApp\"})]<|im_end|>"}
+{"id": "live_simple_137-90-0", "result": "[{\"name\": \"reschedule\", \"parameters\": {\"identifier\": \"Alice-One-one-One\", \"dateOrTime\": \"2023-11-01T20:00:00\", \"timezone\": \"Europe/London\"}}]<|im_end|>"}
+{"id": "live_simple_138-91-0", "result": "[{\"name\": \"reschedule\", \"parameters\": {\"identifier\": \"Bob-123\", \"dateOrTime\": \"2023-11-01T16:00:00Z\", \"timezone\": \"Europe/London\"}}]<|im_end|>"}
+{"id": "live_simple_139-92-0", "result": "[requests.get(url='https://192.168.1.1/sedgeapi/v1/cisco-nir/api/api/v1/anomalies/summary', params={'insightsGroup': 'network222', 'fabric': 'network222'})]<|im_end|>"}
+{"id": "live_simple_14-3-10", "result": "[get_current_weather(location=\"Bangkok, Thailand\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_140-93-0", "result": "[func_name1(user_name=\"Emily\", partner_name=\"Jeff\")]<|im_end|>"}
+{"id": "live_simple_141-94-0", "result": "[func_name1(command=\"docker --version\")]<|im_end|>"}
+{"id": "live_simple_142-94-1", "result": "[dir(Desktop)]<|im_end|>"}
+{"id": "live_simple_143-95-0", "result": "[cmd_controller.execute(command='docker ps')]<|im_end|>"}
+{"id": "live_simple_144-95-1", "result": "[func_name1(command=\"taskkill /IM firefox.exe /F\"))<|im_end|>"}
+{"id": "live_simple_145-95-2", "result": "None of the available functions can be used to list files or directories from drive storage.<|im_end|>"}
+{"id": "live_simple_146-95-3", "result": "[cmd_controller.execute(command=\"start\", command=\"https://huggingface.co\")]<|im_end|>"}
+{"id": "live_simple_147-95-4", "result": "[cmd_controller.execute(command=\"taskkill /im timer.exe /f\"))<|im_end|>"}
+{"id": "live_simple_148-95-5", "result": "None of the available functions can be used to determine what file is located at the specified path.<|im_end|>"}
+{"id": "live_simple_149-95-6", "result": "[cmd_controller.execute(command=\"echo hi\")]<|im_end|>"}
+{"id": "live_simple_15-3-11", "result": "[get_current_weather(location=\"Chennai, TN\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_150-95-7", "result": "[cmd_controller.execute(command=\"shutdown /s /t 0\")]<|im_end|>"}
+{"id": "live_simple_151-95-8", "result": "[cmd_controller.execute(command='netsh wlan disconnect')]<|im_end|>"}
+{"id": "live_simple_152-95-9", "result": "[cmd_controller.execute(command=\"dir D:\\\\ && echo testing.txt\")]<|im_end|>"}
+{"id": "live_simple_153-95-10", "result": "[func_name1(command=\"del \\\"%userprofile%\\\\Desktop\\\\putty.lnk\\\"\")]<|im_end|>"}
+{"id": "live_simple_154-95-11", "result": "[cmd_controller.execute(command='start https://www.youtube.com/watch?v=dQw4w9WgXcQ')]<|im_end|>"}
+{"id": "live_simple_155-95-12", "result": "[cmd_controller.execute(command=\"date\")]<|im_end|>"}
+{"id": "live_simple_156-95-13", "result": "[cmd_controller.execute(command=\"cd C:\\\\\", unit=\"seconds\")]<|im_end|>"}
+{"id": "live_simple_157-95-14", "result": "[cmd_controller.execute(command='echo %time%')]<|im_end|>"}
+{"id": "live_simple_158-95-15", "result": "[cmd_controller.execute(command='taskkill /F /IM code.exe')]<|im_end|>"}
+{"id": "live_simple_159-95-16", "result": "[cmd_controller.execute(command=\"timeout 10\")]<|im_end|>"}
+{"id": "live_simple_16-3-12", "result": "[get_current_weather(location=\"Lang Son\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_160-95-17", "result": "[cmd_controller.execute(command=\"start microsoft.windows.camera\")]<|im_end|>"}
+{"id": "live_simple_161-96-0", "result": "None of the functions provided can be used to analyze the specific image content described in the user query.<|im_end|>"}
+{"id": "live_simple_162-96-1", "result": "[get_items(items=[\"Red and blue circle logo.\", \"Red and yellow circle logo.\", \"Green circle logo.\", \"Black circle logo.\"])]<|im_end|>"}
+{"id": "live_simple_163-96-2", "result": "None of the available functions can retrieve the specific items from the screenshot.<|im_end|>"}
+{"id": "live_simple_164-97-0", "result": "[get_copyright_info(copyright_content=\"Coca-Cola logo\", copyright_holder=\"The Coca-Cola Company\", confidence_score=100)]<|im_end|>"}
+{"id": "live_simple_165-98-0", "result": "[extractor.extract_information(data=[{\"name\": \"\u674e\u96f7\", \"age\": 18}, {\"name\": \"\u674e\u4e3d\", \"age\": 21}]), extractor.extract_information(data=[{\"name\": \"\u674e\u96f7\", \"age\": 18}, {\"name\": \"\u674e\u4e3d\", \"age\": 21}], schema=\"personal_info\")]<|im_end|>"}
+{"id": "live_simple_166-99-0", "result": "[cmd_controller.command(\"echo %time%\")]<|im_end|>"}
+{"id": "live_simple_167-99-1", "result": "None of the available functions can be used to check if VS Code is running.<|im_end|>"}
+{"id": "live_simple_168-99-2", "result": "[func_name1(command='docker start')]<|im_end|>"}
+{"id": "live_simple_169-99-3", "result": "[{\"name\": \"cmd_controller.execute\", \"parameters\": {\"command\": \"d:/playground/pc_controller/env/Scripts/python.exe d:/playground/pc_contoller/test.py\"}}]<|im_end|>"}
+{"id": "live_simple_17-3-13", "result": "[get_current_weather(location=\"Boston, MA\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_170-99-4", "result": "None of the available functions can be used to list files and folders on the C drive.<|im_end|>"}
+{"id": "live_simple_171-99-5", "result": "[cmd_controller.command(\"echo %date%\")]<|im_end|>"}
+{"id": "live_simple_172-99-6", "result": "None of the available functions can check if Docker is running.<|im_end|>"}
+{"id": "live_simple_173-99-7", "result": "[func_name1(command=\"start calc\")]<|im_end|>"}
+{"id": "live_simple_174-100-0", "result": "[get_service_id(service_id=2)]<|im_end|>"}
+{"id": "live_simple_175-101-0", "result": "[get_service_id(service_id=2)]<|im_end|>"}
+{"id": "live_simple_176-102-0", "result": "[get_service_id(service_type=2)]<|im_end|>"}
+{"id": "live_simple_177-103-0", "result": "[get_service_id(service_id=1)]<|im_end|>"}
+{"id": "live_simple_178-103-1", "result": "[get_service_id(service_type=2)]<|im_end|>"}
+{"id": "live_simple_179-104-0", "result": "[get_service_id(service_id=2, province_id=2)]<|im_end|>"}
+{"id": "live_simple_18-3-14", "result": "[get_current_weather(location=\"Moscow\", unit=\"celsius\")]<|im_end|>"}
+{"id": "live_simple_180-105-0", "result": "[get_service_id(service_type=2, province_id=1, rating=4)]<|im_end|>"}
+{"id": "live_simple_181-106-0", "result": "[get_service_id(service_id=2, province_id=1, district_name=\"Chatuchak\", rating=4.5)]<|im_end|>"}
+{"id": "live_simple_182-107-0", "result": "[get_service_providers(service_id=3, province_id=1, district_name='Khlong Sam Wa', sub_district_name='Sai Kong', rating=4.5)]<|im_end|>"}
+{"id": "live_simple_183-108-0", "result": "[getDataForProfessional(avg_rating=2.0, province_id=1)]<|im_end|>"}
+{"id": "live_simple_184-109-0", "result": "[getDataForProfessional(service_id=3, province_id=1, rating=4)]<|im_end|>"}
+{"id": "live_simple_185-110-0", "result": "[get_service_providers(service_id=3, province_id=3, rating=4.5)]<|im_end|>"}
+{"id": "live_simple_186-111-0", "result": "[get_service_providers(service_type=3, province_id=3, rating=4.5, start_available_date=\"2024-12-03T16:00:00\", end_available_date=\"2024-12-03T18:00:00\")]<|im_end|>"}
+{"id": "live_simple_187-112-0", "result": "[get_service_providers(service_id=2, province_id=3, rating=4.5, start_available_date=\"2024-12-03\", end_available_date=\"2024-12-07\", has_late_check_in=false)]<|im_end|>"}
+{"id": "live_simple_188-113-0", "result": "[getDataForProfessional(service_id=2, province_id=3, district_name=\"Sankampang\", sub_district_name=\"Ton Pao\")]<|im_end|>"}
+{"id": "live_simple_189-114-0", "result": "[extractor.extract_information(data=[{\"name\": \"Chester\", \"age\": 42}, {\"name\": \"Jane\", \"age\": 43}])]<|im_end|>"}
+{"id": "live_simple_19-3-15", "result": "[get_current_weather(location=\"Quintana Roo, MX\", unit=\"celsius\")]<|im_end|>"}
+{"id": "live_simple_190-115-0", "result": "[get_raptor_specs(identifier=\"ACHD\", search_type=\"MPN\", include_images=True)]<|im_end|>"}
+{"id": "live_simple_191-115-1", "result": "[func_name1(identifier=\"3pak7\")]<|im_end|>"}
+{"id": "live_simple_192-116-0", "result": "[Weather_1_GetWeather(city=\"Pacifica\", date=\"2023-04-11\")]<|im_end|>"}
+{"id": "live_simple_193-116-1", "result": "[Weather_1_GetWeather(city=\"New York\", date=\"2023-03-08\")]<|im_end|>"}
+{"id": "live_simple_194-116-2", "result": "[Weather_1_GetWeather(city=\"Martinez\", date=\"2023-04-25\")]<|im_end|>"}
+{"id": "live_simple_195-116-3", "result": "[Weather_1_GetWeather(city=\"Palo Alto\", date=\"2023-04-25\")]<|im_end|>"}
+{"id": "live_simple_196-116-4", "result": "[Weather_1_GetWeather(city=\"Alameda\", date=\"2023-04-28\")]<|im_end|>"}
+{"id": "live_simple_197-116-5", "result": "[Weather_1_GetWeather(city=\"Stinson Beach\", date=\"2023-04-05\")]<|im_end|>"}
+{"id": "live_simple_198-116-6", "result": "[Weather_1_GetWeather(city=\"Healdsburg\", date=\"2023-03-02\")]<|im_end|>"}
+{"id": "live_simple_199-116-7", "result": "[Weather_1_GetWeather(city=\"Marshall\", date=\"2023-03-05\")]<|im_end|>"}
+{"id": "live_simple_2-2-0", "result": "[uber.ride(loc=\"2020 Addison Street, Berkeley, CA, USA\", type=\"comfort\", time=600)]<|im_end|>"}
+{"id": "live_simple_20-4-0", "result": "[change_food(food_item=\"burger\", modification_request=\"no onions, extra cheese\")]<|im_end|>"}
+{"id": "live_simple_200-116-8", "result": "[Weather_1_GetWeather(city=\"Fremont\", date=\"2023-03-01\")]<|im_end|>"}
+{"id": "live_simple_201-116-9", "result": "[Weather_1_GetWeather(city=\"Campbell\", date=\"2023-03-04\")]<|im_end|>"}
+{"id": "live_simple_202-116-10", "result": "[Weather_1_GetWeather(city=\"Foster City\", date=\"2023-04-25\")]<|im_end|>"}
+{"id": "live_simple_203-116-11", "result": "[Weather_1_GetWeather(city=\"Washington, DC\", date=\"2023-03-01\")]<|im_end|>"}
+{"id": "live_simple_204-116-12", "result": "[Weather_1_GetWeather(city=\"Rutherford\", date=\"2023-04-22\")]<|im_end|>"}
+{"id": "live_simple_205-116-13", "result": "[Weather_1_GetWeather(city=\"Berkeley\", date=\"2023-04-27\")]<|im_end|>"}
+{"id": "live_simple_206-116-14", "result": "[Weather_1_GetWeather(city=\"London\", date=\"2023-03-05\")]<|im_end|>"}
+{"id": "live_simple_207-116-15", "result": "[Weather_1_GetWeather(city=\"Sacramento\", date=\"2023-04-22\")]<|im_end|>"}
+{"id": "live_simple_208-117-0", "result": "[Movies_3_FindMovies(directed_by=\"Quentin Tarantino\", cast=\"Duane Whitaker\")]<|im_end|>"}
+{"id": "live_simple_209-117-1", "result": "[Movies_3_FindMovies(directed_by=\"David Leitch\", cast=\"Lori Pelenise Tuisano\")]<|im_end|>"}
+{"id": "live_simple_21-4-1", "result": "[change_food(food_item=\"chicken dish\", modification_request=\"extra spicy\")]<|im_end|>"}
+{"id": "live_simple_210-117-2", "result": "[Movies_3_FindMovies(genre=\"Drama\")]<|im_end|>"}
+{"id": "live_simple_211-117-3", "result": "[Movies_3_FindMovies(genre=\"Comic\", cast=\"James Corden\")]<|im_end|>"}
+{"id": "live_simple_212-117-4", "result": "[Movies_3_FindMovies(directed_by='Edgar Wright', genre='comedy')]<|im_end|>"}
+{"id": "live_simple_213-117-5", "result": "[Movies_3_FindMovies(directed_by=\"Tim Burton\", genre=\"Offbeat\")]<|im_end|>"}
+{"id": "live_simple_214-117-6", "result": "[Movies_3_FindMovies(directed_by='Nitesh Tiwari', genre='Comic')]<|im_end|>"}
+{"id": "live_simple_215-117-7", "result": "[Movies_3_FindMovies(genre=\"Fantasy\")]<|im_end|>"}
+{"id": "live_simple_216-117-8", "result": "[Movies_3_FindMovies(directed_by=\"David Leitch\", cast=\"Alex King\")]<|im_end|>"}
+{"id": "live_simple_217-117-9", "result": "[Movies_3_FindMovies(directed_by='Nitesh Tiwari')]<|im_end|>"}
+{"id": "live_simple_218-117-10", "result": "[Movies_3_FindMovies(directed_by=\"Paul Downs Colaizzo\", cast=\"Michaela Watkins\")]<|im_end|>"}
+{"id": "live_simple_219-117-11", "result": "[Movies_3_findmovies(directed_by='Simon Curtis', genre='drama', cast='McKinley Belcher III')]<|im_end|>"}
+{"id": "live_simple_22-5-0", "result": "[ChaFod(TheFod=\"WHOPPER\")]<|im_end|>"}
+{"id": "live_simple_220-117-12", "result": "[Movies_3_FindMovies(directed_by=\"Alexander Mackendrick\", genre=\"thriller\")]<|im_end|>"}
+{"id": "live_simple_221-117-13", "result": "[Movies_3_FindMovies(directed_by='James Gray')]<|im_end|>"}
+{"id": "live_simple_222-117-14", "result": "[Movies_3_FindMovies(directed_by=\"Thurop Van Orman\", cast=\"sterling K. Brown\")]<|im_end|>"}
+{"id": "live_simple_223-117-15", "result": "[Movies_3_FindMovies(genre=\"Imaginative fiction\")]<|im_end|>"}
+{"id": "live_simple_224-117-16", "result": "[Movies_3_FindMovies(directed_by=\"Tim Burton\", genre=\"Offbeat\", cast=\"Johnny Depp\")]<|im_end|>"}
+{"id": "live_simple_225-117-17", "result": "[Movies_3_FindMovies(directed_by='Kirill Mikhanovsky', genre='Comedy-drama')]<|im_end|>"}
+{"id": "live_simple_226-118-0", "result": "[{\"name\": \"text_to_speech.convert\", \"properties\": {\"text\": \"I am a pretty girl\", \"language\": \"es-ES\", \"gender\": \"female\"}}]<|im_end|>"}
+{"id": "live_simple_227-118-1", "result": "[{\"name\": \"text_to_speech.convert\", \"parameters\": {\"text\": \"\u6211\u7231\u5b66\u4e60\", \"language\": \"zh-CN\", \"gender\": \"male\", \"format\": \"wav\"}}]<|im_end|>"}
+{"id": "live_simple_228-119-0", "result": "[func_name1(text=\"I am a pretty girl\")]<|im_end|>"}
+{"id": "live_simple_229-120-0", "result": "[{\"name\": \"requests.get\", \"parameters\": {\"anchor\": \"user\"}}]<|im_end|>"}
+{"id": "live_simple_23-5-1", "result": "[ChaFod(TheFod=\"pizza\")]<|im_end|>"}
+{"id": "live_simple_230-121-0", "result": "[play_song(song_id=\"wjeiruhuq_roar\", quality=\"high\")]<|im_end|>"}
+{"id": "live_simple_231-122-0", "result": "[{\"name\": \"reschedule_event\", \"parameters\": {\"event_identifier\": \"456123\", \"new_datetime\": \"2022-10-24T16:30:00Z\"}}]<|im_end|>"}
+{"id": "live_simple_232-122-1", "result": "[{\"name\": \"reschedule_event\", \"parameters\": {\"event_identifier\": \"med123\", \"new_datetime\": \"2021-04-15T13:45:00Z\"}}]<|im_end|>"}
+{"id": "live_simple_233-123-0", "result": "[book_flight(departure_location=\"Paris, France\", departure_time=\"03/12/2023 15:00\")]<|im_end|>"}
+{"id": "live_simple_234-123-1", "result": "[book_flight(departure_location=\"New York, NY\", departure_time=\"20/06/2022 17:00\")]<|im_end|>"}
+{"id": "live_simple_235-124-0", "result": "[play_spotify_song(query='track:Friends artist:Marshmello')]<|im_end|>"}
+{"id": "live_simple_236-124-1", "result": "[play_spotify_song(query='track:Dil Nu artist:Maninder Buttar')]<|im_end|>"}
+{"id": "live_simple_237-125-0", "result": "[play_spotify_song(query=\"wrecking ball\", artist=\"Miley Cyrus\")]<|im_end|>"}
+{"id": "live_simple_238-125-1", "result": "[play_spotify_song(query='Dil Nu artist:Maninder Buttar')]<|im_end|>"}
+{"id": "live_simple_239-125-2", "result": "[search_song(query='Shape of You')]<|im_end|>"}
+{"id": "live_simple_24-5-2", "result": "[ChaFod(TheFod=\"BURGER\")]<|im_end|>"}
+{"id": "live_simple_240-125-3", "result": "[search_query='Baby Shark')]<|im_end|>"}
+{"id": "live_simple_241-125-4", "result": "[play_spotify_song(query=\"Johnny Johnny Papa\")]<|im_end|>"}
+{"id": "live_simple_242-126-0", "result": "[set_volume(volume=20)]<|im_end|>"}
+{"id": "live_simple_243-126-1", "result": "[set_volume(volume=30)]<|im_end|>"}
+{"id": "live_simple_244-126-2", "result": "[set_volume(volume=70)]<|im_end|>"}
+{"id": "live_simple_245-127-0", "result": "[book_flight(departure_location=\"JFK\", departure_date=\"16/03/2024\", departure_time=\"14:00\")]<|im_end|>"}
+{"id": "live_simple_246-128-0", "result": "[book_flight(departure_location=\"New York, NY\", departure_time=\"15/03/2024\")]<|im_end|>"}
+{"id": "live_simple_247-129-0", "result": "[version_api.VersionApi.get_version()]<|im_end|>"}
+{"id": "live_simple_248-130-0", "result": "[acl_api.AclApi.retrieve_projects(uuid='12', excludeInactive=True, onlyRoot=True)]<|im_end|>"}
+{"id": "live_simple_249-131-0", "result": "[chat_with_friend(user_message=\"Hey bunny, How are you doing?\")]<|im_end|>"}
+{"id": "live_simple_25-5-3", "result": "[ChaFod(TheFod='GREENS')]<|im_end|>"}
+{"id": "live_simple_250-132-0", "result": "[uber.eat.order(restaurants=\"McDonald's\", items=[\"Big Mac\", \"McFlurry\"], quantities=[2, 1]))<|im_end|>"}
+{"id": "live_simple_251-133-0", "result": "[flight.status.check(flight_id=\"IND6E123\", passenger_name=\"Karan\", ticket_number=\"IND4567\")]<|im_end|>"}
+{"id": "live_simple_252-134-0", "result": "[flight.status.check(airlines=\"Indigo\", person_name=\"Karan\", ticket_number=\"IND4567\")]<|im_end|>"}
+{"id": "live_simple_253-135-0", "result": "[uber.eat.order(restaurants=\"McDonald's\", items=[\"burger\"], quantities=[5]), uber.eat.order(restaurants=\"McDonald's\", items=[\"chicken wing\"], quantities=[6])]<|im_end|>"}
+{"id": "live_simple_254-136-0", "result": "[user.mandates(user_id=\"U123\", status=\"pending\")]<|im_end|>"}
+{"id": "live_simple_255-136-1", "result": "[user.mandates(user_id=\"U123456\", status=\"active\")]<|im_end|>"}
+{"id": "live_simple_256-137-0", "result": "[answer_question(statement=\"I submitted a complaint and want to check its status\")]<|im_end|>"}
+{"id": "live_simple_257-137-1", "result": "[answer_question(statement=\"What is the minimum package arrival time?\")]<|im_end|>"}
+{"id": "live_simple_26-6-0", "result": "[uber.ride(loc='123 \u0110\u1ea1i h\u1ecdc, Berkeley, CA 94704', type='plus', time=10)]<|im_end|>"}
+{"id": "live_simple_27-7-0", "result": "[uber.eat.order(items=['burgers', 'chicken wings'], quantities=[5, 6])]<|im_end|>"}
+{"id": "live_simple_28-7-1", "result": "[uber.eat.order(restaurant=\"KFC\", items=[\"McLambchickenburg\"], quantities=[10], items=[\"Coke\"], quantities=[50], items=[\"FriedChickenStick\"], quantities=[30], items=[\"FrenchFries\"], quantities=[90]))<|im_end|>"}
+{"id": "live_simple_29-7-2", "result": "[uber.eat.order(restaurant=\"McDonalds\", items=[\"pizza\"], quantities=[1])]<|im_end|>"}
+{"id": "live_simple_3-2-1", "result": "[uber.ride(loc=\"221B Baker Street, Berkeley, CA, USA\", type=\"plus\", time=600)]<|im_end|>"}
+{"id": "live_simple_30-8-0", "result": "[aws.lexv2_models.list_exports(botId='my-bot-id', botVersion='v2', sortBy='ASC', maxResults=50)]<|im_end|>"}
+{"id": "live_simple_31-8-1", "result": "[aws.lexv2_models.list_exports(botId='B12345', botVersion='v1', sortBy='DESC')]<|im_end|>"}
+{"id": "live_simple_32-9-0", "result": "None of the functions can be used to answer the question as stated.<|im_end|>"}
+{"id": "live_simple_33-10-0", "result": "None of the functions can be used to answer the question as stated.<|im_end|>"}
+{"id": "live_simple_34-11-0", "result": "[answer.string(answer=\"Logistic regression is not present in the text, therefore I cannot answer this question.\")]<|im_end|>"}
+{"id": "live_simple_35-12-0", "result": "None of the functions can be used to answer the question about what logistic regression is.<|im_end|>"}
+{"id": "live_simple_36-13-0", "result": "[parseAnswer(answer=\"The text does not define logistic regression, therefore I cannot answer this question.\")]<|im_end|>"}
+{"id": "live_simple_37-14-0", "result": "[parseAnswer(answer=\"Logistic regression is a statistical method used in machine learning for binary classification problems.\")]<|im_end|>"}
+{"id": "live_simple_38-15-0", "result": "[get_current_weather(location=\"Mariposa, CA\", url=\"https://api.open-meteo.com/v1/forecast\", unit=\"metric\")]<|im_end|>"}
+{"id": "live_simple_39-16-0", "result": "[fetch_weather_data(latitude=37.8651, longitude=-119.5383, units=\"metric\", language=\"en\")]<|im_end|>"}
+{"id": "live_simple_4-3-0", "result": "[get_current_weather(location=\"Tel Aviv\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_40-17-0", "result": "[{\"name\": \"ThinQ_Connect\", \"parameters\": {\"body\": {\"airConJobMode\": \"AIR_CLEAN\", \"windStrength\": \"HIGH\"}}}]<|im_end|>"}
+{"id": "live_simple_41-17-1", "result": "[{\"name\": \"ThinQ_Connect\", \"parameters\": {\"body\": {\"airConJobMode\": \"AIR_DRY\", \"windStrength\": \"MID\"}}}]<|im_end|>"}
+{"id": "live_simple_42-17-2", "result": "[ThinQ_Connect(body={\"airConJobMode\": \"AIR_DRY\", \"windStrength\": \"MID\"})]<|im_end|>"}
+{"id": "live_simple_43-17-3", "result": "[{\"name\": \"ThinQ_Connect\", \"parameters\": {\"body\": {\"airConJobMode\": \"COOL\", \"targetTemperature\": 24, \"windStrength\": \"HIGH\"}}}]<|im_end|>"}
+{"id": "live_simple_44-18-0", "result": "[ThinQ_Connect(body={\"airConOperationMode\": \"POWER_ON\", \"currentJobMode\": \"COOL\"})]<|im_end|>"}
+{"id": "live_simple_45-18-1", "result": "[ThinQ_Connect(body={\"currentJobMode\": \"COOL\", \"targetTemperature\": 20, \"airCleanOperationMode\": \"START\"})]<|im_end|>"}
+{"id": "live_simple_46-19-0", "result": "[ThinQ_Connect(airConJobMode=\"COOL\", windStrength=\"MID\", monitoringEnabled=True, airCleanOperationMode=\"START\", powerSaveEnabled=False, targetTemperature=24)]<|im_end|>"}
+{"id": "live_simple_47-20-0", "result": "[multiply(a=3, b=2)]<|im_end|>"}
+{"id": "live_simple_48-21-0", "result": "[find_beer(brewery=\"Sierra Nevada\", style=\"lager\", taste=\"bitter\", aroma=\"hoppy\", color=\"pale\")]<|im_end|>"}
+{"id": "live_simple_49-21-1", "result": "[find_beer(brewery=\"Creek\", style=\"porter\", aroma=\"chocolaty\", taste=\"bitter\")]<|im_end|>"}
+{"id": "live_simple_5-3-1", "result": "[get_current_weather(location=\"Divin\u00f3polis, MG\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_50-22-0", "result": "[get_latest_carbon_intensity(zone=\"Great Britain\")]<|im_end|>"}
+{"id": "live_simple_51-23-0", "result": "[{\"body\":{\"airConJobMode\":\"COOL\",\"targetTemperature\":22,\"powerSaveEnabled\":true,\"relativeHourToStart\":1,\"relativeMinuteToStart\":30}}]<|im_end|>"}
+{"id": "live_simple_52-23-1", "result": "[{\"body\":{\"airConJobMode\":\"COOL\",\"targetTemperature\":20,\"airCleanOperationMode\":\"START\",\"powerSaveEnabled\":true}},{\"body\":{\"airConJobMode\":\"COOL\",\"airCleanOperationMode\":\"STOP\"}}]<|im_end|>"}
+{"id": "live_simple_53-24-0", "result": "[{\"func_name1\":{\"content\":\"go for shopping at 9 pm\"}}]<|im_end|>"}
+{"id": "live_simple_54-25-0", "result": "[{\"type\": \"delete\", \"content\": \"todo random\"}]<|im_end|>"}
+{"id": "live_simple_55-25-1", "result": "[{\"type\": \"add\", \"content\": \"go for shopping at 9 pm\"}]<|im_end|>"}
+{"id": "live_simple_56-26-0", "result": "[{\"type\": \"delete\", \"content\": \"- go to gym\"}]<|im_end|>"}
+{"id": "live_simple_57-26-1", "result": "[{\"type\": \"add\", \"content\": \"go to sleep at 9 pm\"}]<|im_end|>"}
+{"id": "live_simple_58-27-0", "result": "[get_movies(city=\"Mumbai\")]<|im_end|>"}
+{"id": "live_simple_59-28-0", "result": "[get_movies(city=\"Mumbai\", movie_date=\"2026-09-07\")]<|im_end|>"}
+{"id": "live_simple_6-3-2", "result": "[get_current_weather(location=\"San Francisco, CA\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_60-29-0", "result": "[{\"type\": \"complete\", \"content\": \"Submit monthly financial report\"}]<|im_end|>"}
+{"id": "live_simple_61-29-1", "result": "[{\"type\": \"add\", \"content\": \"go to gym tomorrow.\"}]<|im_end|>"}
+{"id": "live_simple_62-29-2", "result": "[{\"type\": \"delete\", \"content\": \"ravi\"}]<|im_end|>"}
+{"id": "live_simple_63-29-3", "result": "[{\"type\": \"add\", \"content\": \"go to sleep at 9 pm\"}]<|im_end|>"}
+{"id": "live_simple_64-29-4", "result": "[todo(type=\"add\", content=\"go to Goa\")]<|im_end|>"}
+{"id": "live_simple_65-29-5", "result": "[{\"type\": \"add\", \"content\": \"Hi charlie\"}]<|im_end|>"}
+{"id": "live_simple_66-30-0", "result": "[inventory.restock_check(item_ids=[102, 103], threshold=20)]<|im_end|>"}
+{"id": "live_simple_67-31-0", "result": "[obtener_cotizacion_de_creditos(monto_del_credito=1000000, plazo_del_credito_mensual=12, producto=\"auto\", a\\u00f1o_vehiculo=2024, enganche=0.2)]<|im_end|>"}
+{"id": "live_simple_68-32-0", "result": "[sum(a=5.0, b=3.0)]<|im_end|>"}
+{"id": "live_simple_69-33-0", "result": "[analysis_api.AnalysisApi.retrieve_analysis(project=\"SUPERFANCY\", component=\"AB1010CD\", vulnerability=\"ef903ac-893-f00\")]<|im_end|>"}
+{"id": "live_simple_7-3-3", "result": "[get_current_weather(location=\"Riga, Latvia\")]<|im_end|>"}
+{"id": "live_simple_70-34-0", "result": "[get_sensor_alerts(per_page=10, t0=\"2025-10-07\", starting_after=None, ending_before=None, sensor_serial=\"Q3CC-CRT3-SZ2G\")]<|im_end|>"}
+{"id": "live_simple_71-35-0", "result": "[extract_parameters_v1(targets=['millennial'], metrics=['view'], country='US', max_date='2022-07-01')]<|im_end|>"}
+{"id": "live_simple_72-36-0", "result": "[detect_beats_and_filter(capture_percentage=50, confidence_window_size=0.5)]<|im_end|>"}
+{"id": "live_simple_73-36-1", "result": "[detect_beats_and_filter(capture_percentage=90, confidence_window_size=0.25)]<|im_end|>"}
+{"id": "live_simple_74-36-2", "result": "[detect_beats_and_filter(capture_percentage=70, confidence_window_size=0.8)]<|im_end|>"}
+{"id": "live_simple_75-36-3", "result": "[detect_beats_and_filter(confidence_window_size=0.5)]<|im_end|>"}
+{"id": "live_simple_76-37-0", "result": "[language_translator.translate(source_language=\"en\", target_language=\"fr\", text=\"What is your name?\")]<|im_end|>"}
+{"id": "live_simple_77-38-0", "result": "[weather.get(city=\"London\", country=\"UK\")]<|im_end|>"}
+{"id": "live_simple_78-39-0", "result": "{{\"name\": \"send_email\", \"params\": {\"to_address\": \"andy@gorilla.ai\", \"subject\": \"Sales Forecast Request\", \"body\": \"Where is the latest sales forecast spreadsheet?\"}}<|im_end|>"}
+{"id": "live_simple_79-40-0", "result": "[search_hotels(location=\"San Diego\")]<|im_end|>"}
+{"id": "live_simple_8-3-4", "result": "[get_current_weather(location=\"London, UK\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_80-41-0", "result": "[sitefinity_create_contentitem(\n\tTitle=\"Breakthrough in Artificial Intelligence\",\n\tContent=\"<p>Recent breakthroughs in machine learning algorithms have brought us closer than ever before to true artificial intelligence.</p><ul><li>The development of Transformer models has significantly improved language translation capabilities.</li><li>A new type of neural network, called GPT-4 (Generative Pre-trained Transformer version 4), has been released, offering even greater generative power.</li><li>In the field of computer vision, researchers have developed novel techniques for image segmentation, allowing for more precise object detection.</li></ul>\",\n\tMetaTitle=\"AI Break"}
+{"id": "live_simple_81-42-0", "result": "[sitefinity_create_contentitem(ContentItem=\"NewsItem\", Title=\"Julian is testing12\")]<|im_end|>"}
+{"id": "live_simple_82-43-0", "result": "[sitefinity_create_contentitem(ContentItem=\"News\", Title=\"Julian is testing\")]<|im_end|>"}
+{"id": "live_simple_83-44-0", "result": "[sitefinity_create_contentitem(ContentItem=\"news\", Title=\"Julian is Testing\", Content=\"a detailed analysis on the impact of sleep patterns on productivity\", MetaTitle=\"Productivity and Sleep Patterns\", UrlName=\"julian-testing-productivity\")]<|im_end|>"}
+{"id": "live_simple_84-45-0", "result": "[get_coordinates_from_city(city_name=\"Seattle\")]<|im_end|>"}
+{"id": "live_simple_85-46-0", "result": "[open_meteo_api.fetch_weather_data(coordinates=[37.8715, -122.273], units=\"Fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_86-47-0", "result": "[sort_array(array=[1, 54, 3, 1, 76, 2343, 21], reverse=true)]<|im_end|>"}
+{"id": "live_simple_87-48-0", "result": "[get_current_loc(coordinate_format=\"DMS\", include_altitude=true)]<|im_end|>"}
+{"id": "live_simple_88-49-0", "result": "[log_food(food_name=\"chai tea\", portion_amount=16, meal_name=\"snack\")]<|im_end|>"}
+{"id": "live_simple_89-50-0", "result": "[generate_report(user_preferences=\"{'style': 'modern', 'color_scheme': 'warm', 'budget': 'mid-range'}\", data_source=\"internal_database\", output_format=\"DOCX\", include_visuals=True)]<|im_end|>"}
+{"id": "live_simple_9-3-5", "result": "[get_current_weather(location=\"Hyderabad, India\", unit=\"fahrenheit\")]<|im_end|>"}
+{"id": "live_simple_90-51-0", "result": "[temperature(location=\"Paris, France\")]<|im_end|>"}
+{"id": "live_simple_91-52-0", "result": "[fetchPerson(id=4)]<|im_end|>"}
+{"id": "live_simple_92-53-0", "result": "[play_artist(artist_name=\"K\u00e4\u00e4rij\u00e4\")]<|im_end|>"}
+{"id": "live_simple_93-54-0", "result": "[play_artist(artist_name=\"K\u00e4\u00e4rij\u00e4\")]<|im_end|>"}
+{"id": "live_simple_94-55-0", "result": "[play_song(artist_name=\"K\u00e4\u00e4rij\u00e4\", song_name=\"Cha Cha Cha\")]<|im_end|>"}
+{"id": "live_simple_95-56-0", "result": "[process_data(data=[2.5, 3.6, 4.1, 5.2], normalize=True, categories=['red', 'blue', 'green'], encoding_type='one-hot')]<|im_end|>"}
+{"id": "live_simple_96-57-0", "result": "[get_current_weather(location=\"Boston, MA\")]<|im_end|>"}
+{"id": "live_simple_97-57-1", "result": "[get_current_weather(location=\"El Gastor, Andalusia\")]<|im_end|>"}
+{"id": "live_simple_98-58-0", "result": "[get_weather_by_coordinates(city=\"Chennai\", lat=13.0827, lon=-80.2707)]<|im_end|>"}
+{"id": "live_simple_99-59-0", "result": "[connectBluetooth(device_name='ue boom')]<|im_end|>"}

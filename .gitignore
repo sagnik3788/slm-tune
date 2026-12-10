@@ -1,0 +1,7 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+serve/unsloth_compiled_cache/
+benchmarks/.file_locks/
+benchmarks/logs/

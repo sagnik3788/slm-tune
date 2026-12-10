@@ -1,0 +1,50 @@
+{"id": "simple_javascript_0", "result": "[validateUserInput(inputField=\"userInputField\", isComplete=\"true\")]<|im_end|>"}
+{"id": "simple_javascript_1", "result": "[getActiveDataEntries(listElement=\"{'items': [{'id': 1, 'isActive': false}, {'id': 2, 'isActive': true}, {'id': 3, 'isActive': false}]}\")]<|im_end|>"}
+{"id": "simple_javascript_10", "result": "[fetchSalesDepartmentRecords(databaseName=\"employeeRecords\", queryFunction=\"function getSales(record) { return record.department === 'Sales'; }\")]<|im_end|>"}
+{"id": "simple_javascript_11", "result": "[ prioritizeAndSort(items: JSON.stringify(myItemList), priorityStatus: 'urgent', ascending: true ) ]<|im_end|>"}
+{"id": "simple_javascript_12", "result": "[performDataFetch(apiEndpoint=\"https://api.example.com/data\", requestConfig=\"{\"method\": \"GET\"}\", expectedResponse=(\"{\\\"key\\\": \\\"value\\\"}\"), handleErrors=\"true\")]<|im_end|>"}
+{"id": "simple_javascript_13", "result": "[DynamicChartGenerator(userDataArray=\"['apple', 'banana', 'cherry']\", scalingFactor=\"3\", dashboard=\"{'type': 'div', 'style': {'height': '400px'}, 'children': [{'type': 'h1', 'text': 'User Data Visualization'}, {'type': 'gauge', 'value': 75, 'min': 0, 'max': 100}]}\")]<|im_end|>"}
+{"id": "simple_javascript_14", "result": "[chartDataAccessorFactory(chart=\"BarChart\", mn=\"chartModule\", library=visualizationLibrary, config=\"{'DataPoints': {'type': 'array', 'description': 'Array of data points'}, 'Labels': {'type': 'array', 'description': 'Array of corresponding labels'}}\")]<|im_end|>"}
+{"id": "simple_javascript_15", "result": "[ChartSeriesGenerator(labels=\"['Year', 'Sales', 'Profit']\", data=\"['2025', '4800', '600'], ['2026', '5200', '720'], ['2027', '5500', '750']\", chartLayout=\"{'type': 'line', 'axes': {'x': {'title': 'Year'}, 'y': {'title': 'Value'}}}\")]<|im_end|>"}
+{"id": "simple_javascript_16", "result": "[rotateVertices(vertices=\"[[10, 15], [20, 25]]\", pivot=\"[[12, 17]]\", angle=\"30\")]<|im_end|>"}
+{"id": "simple_javascript_17", "result": "[generateNotificationHandler(app=\"app\", priorityLevel=\"3\", messagingService=\"messagingSvc\", notificationType=\"2\")]<|im_end|>"}
+{"id": "simple_javascript_18", "result": "[calculateFinalVelocity(time=\"5\", gravity=\"9.81\", initialVelocity=\"0\")]<|im_end|>"}
+{"id": "simple_javascript_19", "result": "[configureShaderMaterial(property='materialProps', textures='textureList', object3D='meshObject')]<|im_end|>"}
+{"id": "simple_javascript_2", "result": "[extractLastTransactionId(filepath=\"/var/log/db.log\", status=[\"completed\", \"failed\"], encoding=\"utf-8\")]<|im_end|>"}
+{"id": "simple_javascript_20", "result": "[buttonAddClickHandler(element=\"myButton\", callback=\"handleButtonClick\", options={\"stopPropagation\": true})]<|im_end|>"}
+{"id": "simple_javascript_21", "result": "[findProductById(products='[\"Product A\", \"Product B\", \"Product C\"]', id='123')]<|im_end|>"}
+{"id": "simple_javascript_22", "result": "[resetStateProperty(stateProperty=\"userSession\")]<|im_end|>"}
+{"id": "simple_javascript_23", "result": "[createAuthToken(username=\"johndoe\", options={\"issuer\": \"myapp.net\", \"role\": \"admin\", \"algorithm\": \"HS256\"}, validity=\"3600\")]<|im_end|>"}
+{"id": "simple_javascript_24", "result": "[getUniqueSorted(array=\"[3, 1, 2, 1, 4, 3]\")]<|im_end|>"}
+{"id": "simple_javascript_25", "result": "[trackSubmitWithValidation(obj=\"formHandler\", validationFlags=\"[\\\"isRequired\\\", \\\"isValidEmail\\\"]\")]<|im_end|>"}
+{"id": "simple_javascript_26", "result": "[{\"name\": \"contentUpdater\", \"parameters\": {\"elementID\": \"contentBox\", \"newContent\": \"Hello World\", \"action\": \"update\"}}]<|im_end|>"}
+{"id": "simple_javascript_27", "result": "[validateReactProp(obj='serviceProvider', componentName='UserProfile')]<|im_end|>"}
+{"id": "simple_javascript_28", "result": "[filterBooksByAuthor(library='library', author='J.K. Rowling')]<|im_end|>"}
+{"id": "simple_javascript_29", "result": "[EventScheduler(events=\"{'setupStage': {'event': 'setupStageFunction'}, 'cleanupStage': {'event': 'cleanStageFunction', 'concurrencyLimit': '3'}\"), func_name2('setupStageFunction')]]<|im_end|>"}
+{"id": "simple_javascript_3", "result": "[submitAtCoordinate(action=\"submit\", formId=\"loginForm\", coordinates=\"[0.3, 0.6]\")]<|im_end|>"}
+{"id": "simple_javascript_30", "result": "[setText(newText=\"Hello, World!\", start=\"5\", length=\"7\")]<|im_end|>"}
+{"id": "simple_javascript_31", "result": "[transformAllDecoratorsOfDeclaration(node=\"myNode\", container=\"myContainer\")]<|im_end|>"}
+{"id": "simple_javascript_32", "result": "[pollQueue(queue=\"fileWatchQueue\", pollingInterval=\"500ms\", pollIndex=\"0\", chunkSize=\"10\")]<|im_end|>"}
+{"id": "simple_javascript_33", "result": "[emitNewLineBeforeLeadingComments(lineMap=\"tsLineMap\", writer=\"tsWriter\", node=\"42\")]<|im_end|>"}
+{"id": "simple_javascript_34", "result": "[forEachType(unionTypeObj, processType)]<|im_end|>"}
+{"id": "simple_javascript_35", "result": "[areDeclarationFlagsIdentical(left=parameterObject, right=variableDeclarationObject)]<|im_end|>"}
+{"id": "simple_javascript_36", "result": "[updateBreak(node=\"breakNode\", label=\"'loopEnd'\")]<|im_end|>"}
+{"id": "simple_javascript_37", "result": "[addInitializedPropertyStatements(statements=\"[\\\"width\\\", \\\"height\\\"]\", receiver=\"shape\")]<|im_end|>"}
+{"id": "simple_javascript_38", "result": "[getDirectoryToWatchFromFailedLookupLocationDirectory(dir=\"/projects/myApp/node_modules/react\", dirPath=\"/projects/myApp/node_modules/react\")]<|im_end|>"}
+{"id": "simple_javascript_39", "result": "[maybeAddJsSyntheticRestParameter(declaration='function processArgs(...args) { /* ... */ }', parameters='[\"...\"]')]<|im_end|>"}
+{"id": "simple_javascript_4", "result": "[emailFormatValidator(email=\"example@domain.com\")]<|im_end|>"}
+{"id": "simple_javascript_40", "result": "[assignOwnDefaults(objectValue=\"12\", sourceValue=\"10\", key=\"maxItems\", object=\"{\"maxItems\": 12}\")]<|im_end|>"}
+{"id": "simple_javascript_41", "result": "[{\"name\": \"queue_1\", \"description\": \"\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"worker\": {\"type\": \"string\", \"description\": \"The worker function that processes each task.\"}, \"concurrency\": {\"type\": \"string\", \"description\": \"The maximum number of tasks to process concurrently.\"}}, \"required\": [\"worker\", \"concurrency\"]}}<|im_end|>"}
+{"id": "simple_javascript_42", "result": "[init_queue(t: 'log(\"Task started\")', n: '1.0', e: '{\"event\": {\"type\": \"queue_saturated\", \"message\": \"Queue is saturated\"}}, {\"event\": {\"type\": \"queue_unsaturated\", \"message\": \"Queue is unsaturated\"}})]<|im_end|>"}
+{"id": "simple_javascript_43", "result": "[invokeCallback(callback=\"function processResult(error=null, value='Operation successful') { throw error; }\", error=\"null\", value=\"Operation successful\")]<|im_end|>"}
+{"id": "simple_javascript_44", "result": "[{\"name\": \"processNode\", \"parameters\": {\"node\": \"currentNode\", \"st\": \"nodeState\", \"c\": \"{\\\"action\\\": \\\"log\\\", \\\"message\\\": \\\"Processing node with ID: currentNode\\\"}\"}]}<|im_end|>"}
+{"id": "simple_javascript_45", "result": "[get_remote_refs('https://github.com/yarnpkg/berry', {'startingCwd': '/home/user/projects'})]<|im_end|>"}
+{"id": "simple_javascript_46", "result": "[updateObjectProperty(r=\"packageInfo\", e=\"version\", t=\"'1.2.3'\")]<|im_end|>"}
+{"id": "simple_javascript_47", "result": "[get_days_diff(r='2023-04-01', e='2023-04-15', t='days')]<|im_end|>"}
+{"id": "simple_javascript_48", "result": "[updateDOMListeners(oldVnode: '{\"click\": {\"handler\": \"console.log(\"Clicked!\")}}', vnode: '{\"click\": {\"handler\": \"function handleClick(event) { console.log('Clicked with data:', event.detail); }\"}}')]<|im_end|>"}
+{"id": "simple_javascript_49", "result": "[convertEnumeratedValue(key=\"contenteditable\", value=\"plaintext-only\")]<|im_end|>"}
+{"id": "simple_javascript_5", "result": "[manageReactState(store: '{\"initialState\": {\"user\": {\"id\": 1, \"email\": \"john.doe@example.com\"}, \"orders\": [{\"id\": 1, \"status\": \"pending\"}, {\"id\": 2, \"status\": \"shipped\"}]}, reducers: {\"addOrder\": {\"return\": (state, payload) => ({...state, orders: [...state.orders, payload]})}, \"updateUserEmail\": {\"return\": (state, payload) => ({...state, user: {...state.user, email: payload.newEmail}})}}, middlewares: [\"loggerMiddleware\", \"apply"}
+{"id": "simple_javascript_6", "result": "[mapTransitions(category: 'transition', limit: '4')]<|im_end|>"}
+{"id": "simple_javascript_7", "result": "[getNextKeyValues(ctx=\"dataAnalysisContext\", currentKey=\"userId\")]<|im_end|>"}
+{"id": "simple_javascript_8", "result": "[doesEmailInputExist(formElem=\"emailForm\", inputName=\"emailAddress\")]<|im_end|>"}
+{"id": "simple_javascript_9", "result": "[validateApiResponse(jsonPayload=\"{\"responseCode\":\"200\",\"data\":{\"id\":1,\"name\":\"John Smith\"}}\", keyToCheck=\"expectedKey\", processingCallback=\"console.log('API responded with expected data')\")]<|im_end|>"}

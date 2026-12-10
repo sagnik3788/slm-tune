@@ -1,0 +1,200 @@
+{"id": "multiple_0", "result": "[triangle_properties.get(side1=5, side2=4, side3=3)]<|im_end|>"}
+{"id": "multiple_1", "result": "[triangle_area_heron(side1=3, side2=4, side3=5)]<|im_end|>"}
+{"id": "multiple_10", "result": "[database.modify_columns(db_name=\"employees\", table=\"personal_data\", operation=\"delete\", columns=[\"email_address\", \"social_security_number\"])]<|im_end|>"}
+{"id": "multiple_100", "result": "[math.hcf(number1=36, number2=24)]<|im_end|>"}
+{"id": "multiple_101", "result": "[math.gcd(num1=12, num2=18)]<|im_end|>"}
+{"id": "multiple_102", "result": "[calculate_displacement(initial_velocity=10, time=5, acceleration=9.8)]<|im_end|>"}
+{"id": "multiple_103", "result": "[calculate_final_speed(initial_velocity=0, height=100)]<|im_end|>"}
+{"id": "multiple_104", "result": "[get_shortest_driving_distance(origin=\"New York City\", destination=\"Washington D.C.\")]<|im_end|>"}
+{"id": "multiple_105", "result": "[calculate_magnetic_field(current=5, radius=4)]<|im_end|>"}
+{"id": "multiple_106", "result": "[float(9.0E-7)]<|im_end|>"}
+{"id": "multiple_107", "result": "[calculate_density(mass=45, volume=15)]<|im_end|>"}
+{"id": "multiple_108", "result": "[calc_heat_capacity(temp=298, volume=10)]<|im_end|>"}
+{"id": "multiple_109", "result": "[get_proteins(cell_compartment=\"plasma membrane\", include_description=true)]<|im_end|>"}
+{"id": "multiple_11", "result": "[math_roots.quadratic(a=5, b=20, c=-25)]<|im_end|>"}
+{"id": "multiple_110", "result": "[mutation_type.find(snp_id=\"rs6034464\")]<|im_end|>"}
+{"id": "multiple_111", "result": "[calculate_genotype_frequency(allele_frequency=0.3, genotype=\"AA\")]<|im_end|>"}
+{"id": "multiple_112", "result": "[forest_growth_forecast(location=\"Yellowstone National Park\", years=5, include_human_impact=True)]<|im_end|>"}
+{"id": "multiple_113", "result": "[calculate_fitness(trait_values=[0.8, 0.7], trait_contributions=[0.4, 0.6])]<|im_end|>"}
+{"id": "multiple_114", "result": "[prediction.evolution(species=\"Homo Sapiens\", years=50, model=\"Darwin\")]<|im_end|>"}
+{"id": "multiple_115", "result": "[find_restaurants(location=\"Manhattan\", food_type=\"Thai\", number=5, dietary_requirements=[\"vegan\"])]<|im_end|>"}
+{"id": "multiple_116", "result": "[calculate_bmi(weight=85, height=180)]<|im_end|>"}
+{"id": "multiple_117", "result": "[calculate_BMI(weight_kg=70, height_m=1.75)]<|im_end|>"}
+{"id": "multiple_118", "result": "[imdb.find_movies_by_actor(actor_name=\"Leonardo DiCaprio\", year=2010)]<|im_end|>"}
+{"id": "multiple_119", "result": "[database.query(table='user', conditions=[{'field': 'age', 'operation': '>', 'value': 25}, {'field': 'job', 'operation': '=', 'value': 'engineer'}])]<|im_end|>"}
+{"id": "multiple_12", "result": "[calculate_YOY_growth_rate(company_name=\"Tech Inc\", year1=2019, year1_revenue=1000000, year2=2020, year2_revenue=1200000)]<|im_end|>"}
+{"id": "multiple_120", "result": "[light_travel_time(distance_in_light_years=4)]<|im_end|>"}
+{"id": "multiple_121", "result": "[geometry.area_triangle(base=6, height=10)]<|im_end|>"}
+{"id": "multiple_122", "result": "[run_linear_regression(predictors=['Age', 'Income', 'Education'], target='Purchase_Amount', standardize=True)]<|im_end|>"}
+{"id": "multiple_123", "result": "[calculate_probability(total_outcomes=52, favorable_outcomes=4)]<|im_end|>"}
+{"id": "multiple_124", "result": "[probabilities.calculate_single(total_outcomes=52, event_outcomes=4)]<|im_end|>"}
+{"id": "multiple_125", "result": "[run_two_sample_ttest(group1=[3, 4, 5, 6, 4], group2=[7, 8, 9, 8, 7], equal_variance=True)]<|im_end|>"}
+{"id": "multiple_126", "result": "[python3(t_test(dataset_A=[12, 24, 36], dataset_B=[15, 30, 45]))]<|im_end|>"}
+{"id": "multiple_127", "result": "[finance.calculate_quarterly_dividend_per_share(total_payout=50000000, outstanding_shares=100000000)]<|im_end|>"}
+{"id": "multiple_128", "result": "[calculate_return_on_equity(net_income=2000000, shareholder_equity=10000000)]<|im_end|>"}
+{"id": "multiple_129", "result": "[compound_interest(principal=10000, annual_rate=5.0, compounding_freq=\"monthly\", time_in_years=5)]<|im_end|>"}
+{"id": "multiple_13", "result": "[corporate_finance.revenue_forecast(company=\"XYZ\", product=\"A\", sales_units_increase_percentage=10)]<|im_end|>"}
+{"id": "multiple_130", "result": "[calculate_cagr(initial_value=2000, final_value=3000, period_in_years=4)]<|im_end|>"}
+{"id": "multiple_131", "result": "[market_performance.get_data(indexes=['S&P 500', 'Dow Jones'], days=5)]<|im_end|>"}
+{"id": "multiple_132", "result": "[finance.calculate_future_value(initial_investment=20000, rate_of_return=0.08, years=5)]<|im_end|>"}
+{"id": "multiple_133", "result": "[calculate_mutual_fund_balance(investment_amount=50000, annual_yield=0.05, years=3)]<|im_end|>"}
+{"id": "multiple_134", "result": "[get_crime_record(case_number=\"CA123456\", county=\"San Diego\")]<|im_end|>"}
+{"id": "multiple_135", "result": "[get_case_info(docket=\"2022/AL2562\", court=\"California\", info_type=\"victim\")]<|im_end|>"}
+{"id": "multiple_136", "result": "[get_crime_rate(city=\"San Francisco\", state=\"California\", type=\"violent\", year=2020)]<|im_end|>"}
+{"id": "multiple_137", "result": "[lawsuit_search(company=\"Google\", start_date=\"2021-01-01\", location=\"California\", status=\"ongoing\")]<|im_end|>"}
+{"id": "multiple_138", "result": "[legal_case.fetch(case_id='R-v-Adams', details=True)]<|im_end|>"}
+{"id": "multiple_139", "result": "[find_company_lawsuits(company_name='Apple Inc.', year=2010, case_type='Patent')]<|im_end|>"}
+{"id": "multiple_14", "result": "[finance.property_depreciation(initial_cost=200000, depreciation_rate=3, years=5)]<|im_end|>"}
+{"id": "multiple_140", "result": "[lawsuits_search(company_name=\"Google\", location=\"California\", year=2020, case_type=\"all\")]<|im_end|>"}
+{"id": "multiple_141", "result": "[get_suitability(case_id=1234,closed_status=True)]<|im_end|>"}
+{"id": "multiple_142", "result": "[weather.humidity_forecast(location=\"Miami\", days=7)]<|im_end|>"}
+{"id": "multiple_143", "result": "[calculate_slope_gradient(point1=[40.7128, -74.006], point2=[34.0522, -118.2437], unit=\"degree\")]<|im_end|>"}
+{"id": "multiple_144", "result": "[air_quality(location=\"London\", date=\"2022-08-16\")]<|im_end|>"}
+{"id": "multiple_145", "result": "[calculate_emissions(distance=12000, fuel_type=\"gasoline\", fuel_efficiency=20)]<|im_end|>"}
+{"id": "multiple_146", "result": "[restaurant.find_nearby(location=\"Seattle\", cuisine=\"Chinese\", max_distance=10)]<|im_end|>"}
+{"id": "multiple_147", "result": "[get_directions(start=\"New York\", end=\"Los Angeles\", avoid=[\"highways\", \"tolls\"])]<|im_end|>"}
+{"id": "multiple_148", "result": "[get_stock_info(company_name=\"Apple Inc.\", detail_level=\"detailed\")]<|im_end|>"}
+{"id": "multiple_149", "result": "[{\"name\": \"sentiment_analysis\", \"parameters\": {\"text\": \"I love the food here! It's always fresh and delicious.\"}}]<|im_end|>"}
+{"id": "multiple_15", "result": "[get_solar_energy_potential(coordinates=[43.653225, -79.383186], panel_area=80000, month=\"December\")]<|im_end|>"}
+{"id": "multiple_150", "result": "[calculate_neuronal_activity(input_synaptic_rate=200, weight=0.5, decay_rate=0.1)]<|im_end|>"}
+{"id": "multiple_151", "result": "[search_twitter_users(query=\"psychology behavior group dynamics\", follow=True)]<|im_end|>"}
+{"id": "multiple_152", "result": "[history.get_key_events(country=\"Germany\", start_year=1871, end_year=1945, event_type=[\"War\"])]<|im_end|>"}
+{"id": "multiple_153", "result": "[get_event_date(event=\"Treaty of Lisbon\")]<|im_end|>"}
+{"id": "multiple_154", "result": "[US_president.in_year(year=1861, full_name=True)]<|im_end|>"}
+{"id": "multiple_155", "result": "[get_discoverer(discovery=\"neutron\", detail=True)]<|im_end|>"}
+{"id": "multiple_156", "result": "[historical_contrib.scientist='Albert Einstein', date='1915-03-17', category='Physics']<|im_end|>"}
+{"id": "multiple_157", "result": "[get_earliest_reference(name=\"Jesus Christ\", source=\"historical records\")]<|im_end|>"}
+{"id": "multiple_158", "result": "[religious_history.get_papal_biography(papal_name=\"Innocent III\", include_contributions=True)]<|im_end|>"}
+{"id": "multiple_159", "result": "[calculate_paint_needed(coverage_rate=400, length=30, height=12)]<|im_end|>"}
+{"id": "multiple_16", "result": "[calculate_ne(species=\"tiger\", generations=100, probability=0.95)]<|im_end|>"}
+{"id": "multiple_160", "result": "[get_sculpture_info(artist_name=\"James Plensa\", detail=True)]<|im_end|>"}
+{"id": "multiple_161", "result": "[find_exhibition(location=\"New York\", art_form=\"modern\", month=\"upcoming\")]<|im_end|>"}
+{"id": "multiple_162", "result": "[analyze_structure(building_id=\"B1004\", floors=[2, 3, 4], mode=\"dynamic\")]<|im_end|>"}
+{"id": "multiple_163", "result": "[metropolitan_museum.get_top_artworks(number=5, sort_by=\"popularity\")]<|im_end|>"}
+{"id": "multiple_164", "result": "[get_instrument_price(brand=\"Fender\", model=\"American Professional II\", finish=\"Rosewood\")]<|im_end|>"}
+{"id": "multiple_165", "result": "[find(model=\"Gibson Les Paul\", condition=\"Excellent\", location=\"Chicago\")]<|im_end|>"}
+{"id": "multiple_166", "result": "[concert.genre(\"classical\").location(\"Los Angeles\").date(\"this weekend\").price_range(\"cheap\")]<|im_end|>"}
+{"id": "multiple_167", "result": "[{\"name\": \"music_generator.generate_melody\", \"parameters\": {\"key\": \"C\", \"start_note\": \"C4\", \"length\": 16, \"tempo\": 120}}]<|im_end|>"}
+{"id": "multiple_168", "result": "[get_song_lyrics(song_title=\"Bohemian Rhapsody\", artist_name=\"Queen\")]<|im_end|>"}
+{"id": "multiple_169", "result": "[musical_scale(key=\"C#\", scale_type=\"major\")]<|im_end|>"}
+{"id": "multiple_17", "result": "[get_rate(from_currency=\"EUR\", to_currency=\"USD\", date=\"2022-01-01\")]<|im_end|>"}
+{"id": "multiple_170", "result": "[get_soccer_player_stats(player_name=\"Cristiano Ronaldo\", season=\"2019-2020\")]<|im_end|>"}
+{"id": "multiple_171", "result": "[game_result.get_winner(teams=[\"Lakers\", \"Clippers\"], date=\"2021-01-28\")]<|im_end|>"}
+{"id": "multiple_172", "result": "[search_athlete(name=\"LeBron James\", sport=\"basketball\")]<|im_end|>"}
+{"id": "multiple_173", "result": "[get_defense_ranking(season=2021,top=1)]<|im_end|>"}
+{"id": "multiple_174", "result": "[{\"name\": \"sports_ranking\", \"parameters\": {\"team\": \"Manchester United\", \"league\": \"Premier League\"}}]<|im_end|>"}
+{"id": "multiple_175", "result": "[get_tennis_player_ranking('woman', 'tennis')]<|im_end|>"}
+{"id": "multiple_176", "result": "[manchester_united.get_schedule(num_of_games=6, league=\"Premier League\")]<|im_end|>"}
+{"id": "multiple_177", "result": "[board_game.chess.get_top_players(location=\"New York\", minimum_rating=2300)]<|im_end|>"}
+{"id": "multiple_178", "result": "[find_card_in_deck(rank=\"Queen\", suit=\"Hearts\")]<|im_end|>"}
+{"id": "multiple_179", "result": "[{\"name\": \"poker_probability.full_house\", \"parameters\": {\"deck_size\": 52, \"hand_size\": 5}}]<|im_end|>"}
+{"id": "multiple_18", "result": "[ european_history.battle_details(battle=\"Battle of Stalingrad\")]<|im_end|>"}
+{"id": "multiple_180", "result": "[game_stats.fetch_player_statistics(game=\"Zelda\", username=\"Sam\", platform=\"Switch\")]<|im_end|>"}
+{"id": "multiple_181", "result": "[soccer.get_last_match(team_name=\"Liverpool F.C.\", include_stats=True)]<|im_end|>"}
+{"id": "multiple_182", "result": "[multiplayer_game_finder(rating=4.5, platform=\"Windows 10\")]<|im_end|>"}
+{"id": "multiple_183", "result": "[get_recipe_info(website=\"foodnetwork.com\", recipe=\"Beef Lasagna\")]<|im_end|>"}
+{"id": "multiple_184", "result": "[recipe_search(dietary_restriction=\"Vegetarian\", ingredients=[\"pasta\", \"milk-based cheese\"], servings=2)]<|im_end|>"}
+{"id": "multiple_185", "result": "[find_closest(location=\"Boston\", cuisine=\"sushi\", amenities=[\"Patio\"])]<|im_end|>"}
+{"id": "multiple_186", "result": "[find_recipe(dietary_restrictions=\"vegan\", recipe_type=\"dessert\", time=30)]<|im_end|>"}
+{"id": "multiple_187", "result": "[whole_foods.check_price(location=\"Whole Foods in Los Angeles\", items=[\"tomatoes\", \"lettuce\"])]<|im_end|>"}
+{"id": "multiple_188", "result": "[find_closest_grocery_store(location=\"Berkeley\", rating=4.5, products=[\"tomatoes\", \"pet_food\"]))<|im_end|>"}
+{"id": "multiple_189", "result": "[timezone.convert(time=\"3pm\", from_timezone=\"America/New_York\", to_timezone=\"Europe/London\")]<|im_end|>"}
+{"id": "multiple_19", "result": "[get_schisms(religion=\"Christianity\", count=3)]<|im_end|>"}
+{"id": "multiple_190", "result": "[book_hotel(hotel_name=\"Hilton\", location=\"Chicago\", room_type=\"single\", start_date=\"2022-12-10\", nights=2)]<|im_end|>"}
+{"id": "multiple_191", "result": "[book_hotel(hotel_name=\"Hotel Paradise\", location=\"Las Vegas\", room_type=\"luxury\", start_date=\"2022-05-12\", stay_duration=3)]<|im_end|>"}
+{"id": "multiple_192", "result": "[currency_conversion.convert(amount=150, from_currency=\"EUR\", to_currency=\"CAD\")]<|im_end|>"}
+{"id": "multiple_193", "result": "[maps.get_distance_duration(start_location=\"Eiffel Tower, Paris\", end_location=\"Louvre Museum, Paris\")]<|im_end|>"}
+{"id": "multiple_194", "result": "[\n    {\n        \"name\": \"get_museum_hours\",\n        \"parameters\": {\n            \"museum_name\": \"Metropolitan Museum of Art\",\n            \"day\": \"Saturday\"\n        }\n    }\n]<|im_end|>"}
+{"id": "multiple_195", "result": "[calc_heat_capacity(temp=298, volume=10, gas=\"air\")]<|im_end|>"}
+{"id": "multiple_196", "result": "[get_proteins(cell_compartment=\"plasma membrane\", include_description=true)]<|im_end|>"}
+{"id": "multiple_197", "result": "[mutation_type.find(snp_id=\"rs6034464\")]<|im_end|>"}
+{"id": "multiple_198", "result": "[calculate_genotype_frequency(allele_frequency=0.3, genotype=\"AA\")]<|im_end|>"}
+{"id": "multiple_199", "result": "[forecast(location=\"Yellowstone\", years=5, include_human_impact=True)]<|im_end|>"}
+{"id": "multiple_2", "result": "[country_info.capital(country=\"Brazil\")]<|im_end|>"}
+{"id": "multiple_20", "result": "[sculpture_price.calculate(material=\"marble\", size=3)]<|im_end|>"}
+{"id": "multiple_21", "result": "[generate_sound_wave(frequency=440, duration=5)]<|im_end|>"}
+{"id": "multiple_22", "result": "[get_most_points_single_game()]<|im_end|>"}
+{"id": "multiple_23", "result": "[{\"name\": \"basketball.player_stats.get\", \"params\": {\"player_name\": \"LeBron James\", \"stats_fields\": [\"points_per_game\", \"assists\", \"minutes_per_game\"]}}]<|im_end|>"}
+{"id": "multiple_24", "result": "[route_planner.calculate_route(start=\"London\", destination=\"Edinburgh\", method=\"fastest\"), {\"distance_km\": 405}]<|im_end|>"}
+{"id": "multiple_25", "result": "[video_games.store_price(game_title=\"Assassins Creed Valhalla\", platform=\"PlayStation\", region=\"United States\")]<|im_end|>"}
+{"id": "multiple_26", "result": "[game_rewards.get(game=\"Fortnite\", platform=\"Playstation\")]<|im_end|>"}
+{"id": "multiple_27", "result": "[maps.shortest_path(start_location=\"Paris, France\", end_location=\"Rome, Italy\", mode=\"transit\")]<|im_end|>"}
+{"id": "multiple_28", "result": "[solve.quadratic_equation(a=2, b=3, c=-4)]<|im_end|>"}
+{"id": "multiple_29", "result": "[functions.intersect(function1=\"3*x + 2\", function2=\"2*x + 3\")]<|im_end|>"}
+{"id": "multiple_3", "result": "[EuclideanDistance.calculate(pointA=[3, 4], pointB=[1, 2])]<|im_end|>"}
+{"id": "multiple_30", "result": "[rectangle.area(length=12, width=5)]<|im_end|>"}
+{"id": "multiple_31", "result": "[geometry_rectangle.calculate(width=7, length=10)]<|im_end|>"}
+{"id": "multiple_32", "result": "[geometry.calculate_cone_volume(radius=4, height=7)]<|im_end|>"}
+{"id": "multiple_33", "result": "[calculate_integral(func=\"lambda x: 3 * x ** 2\", a=1, b=2)]<|im_end|>"}
+{"id": "multiple_34", "result": "[math.lcm(num1=18, num2=12)]<|im_end|>"}
+{"id": "multiple_35", "result": "[calculate_gcd(num1=128, num2=256)]<|im_end|>"}
+{"id": "multiple_36", "result": "[calculate_speed_from_rest(distance=20, time=4)]<|im_end|>"}
+{"id": "multiple_37", "result": "[physics.wave_velocity(frequency=500, wavelength=\u03bb)]<|im_end|>"}
+{"id": "multiple_38", "result": "[library.search_book(book_name=\"The Alchemist\", city=\"New York\")]<|im_end|>"}
+{"id": "multiple_39", "result": "[ride_hailing.get_rides(source=\"New York\", destination=\"Philadelphia\", max_cost=50)]<|im_end|>"}
+{"id": "multiple_4", "result": "[calculate_displacement(initial_speed=20, acceleration=10, time=5)]<|im_end|>"}
+{"id": "multiple_40", "result": "[electromagnetism.amperes_circuital_law(radius=8, enclosed_current=12)]<|im_end|>"}
+{"id": "multiple_41", "result": "[{\"name\": \"magnetic_field.calculate\", \"parameters\": {\"I\": 10, \"r\": 0.01}}]<|im_end|>"}
+{"id": "multiple_42", "result": "[calculate_final_temperature(quantity1=2, temperature1=300, quantity2=3, temperature2=400)]<|im_end|>"}
+{"id": "multiple_43", "result": "[physical.calc_work(mols=5, substance=\"C6H12O6\")]<|im_end|>"}
+{"id": "multiple_44", "result": "[calculate.weight_in_space(weight_earth_kg=70, planet=\"Mars\")]<|im_end|>"}
+{"id": "multiple_45", "result": "[geology.get_era(era_name=\"Ice age\", calculate_years_ago=True)]<|im_end|>"}
+{"id": "multiple_46", "result": "[sort_list(elements=['Sam', 'Alice', 'Jack'], order='asc')]<|im_end|>"}
+{"id": "multiple_47", "result": "[cosine_similarity.calculate(vector1=[3, 2, 1], vector2=[1, 2, 3]))<|im_end|>"}
+{"id": "multiple_48", "result": "[library.find_nearby(location=\"New York City\", preferences=[\"Pet-friendly\", \"Disabled Access\"])]<|im_end|>"}
+{"id": "multiple_49", "result": "[calc_Compound_Interest(principle_amount=1500, duration=2, annual_rate=2.5)]<|im_end|>"}
+{"id": "multiple_5", "result": "[weather.get_by_coordinates_date(coordinates=(46.603354, 1.8883340), date=\"2019-12-13\")]<|im_end|>"}
+{"id": "multiple_50", "result": "[house_price_forecast(location=\"New York\", months=1)]<|im_end|>"}
+{"id": "multiple_51", "result": "[dict(desired_sum=7, n_rolls=2)]<|im_end|>"}
+{"id": "multiple_52", "result": "[currency_conversion(amount=100, from_currency=\"EUR\", to_currency=\"USD\")]<|im_end|>"}
+{"id": "multiple_53", "result": "[linear_regression(independent_var=[\"interest_rates\", \"unemployment_rates\"], dependent_var=\"house_prices\", forecast_period=5)]<|im_end|>"}
+{"id": "multiple_54", "result": "[corporate_finance.dividend_data(company=\"Apple Inc\", years=5)]<|im_end|>"}
+{"id": "multiple_55", "result": "[stock_forecast(company=\"Google\", days=3)]<|im_end|>"}
+{"id": "multiple_56", "result": "[avg_closing_price(company=\"Apple\", days=60)]<|im_end|>"}
+{"id": "multiple_57", "result": "[financial.compound_interest(principle=1000, rate=0.05, time=10, n=4)]<|im_end|>"}
+{"id": "multiple_58", "result": "[search(expertise=\"Divorce\", location=\"Los Angeles\")]<|im_end|>"}
+{"id": "multiple_59", "result": "[lawyer_finder(location=\"New York\", specialization=[\"criminal law\"], experience=5)]<|im_end|>"}
+{"id": "multiple_6", "result": "[capacitance_calculator.calculate(A=10, d=0.01, K=1)]<|im_end|>"}
+{"id": "multiple_60", "result": "[humidity_temperature_forecast(location=\"New York City\", days=7)]<|im_end|>"}
+{"id": "multiple_61", "result": "[find_suitable_landscape_architect(specialization=\"small_space_garden_design\", location=\"Portland\", years_experience=5)]<|im_end|>"}
+{"id": "multiple_62", "result": "[find_nature_park(location=\"Boston, MA\", features=[\"camping\", \"scenic view\"]))<|im_end|>"}
+{"id": "multiple_63", "result": "[air_quality_forecast(location=\"New York\", days=7)]<|im_end|>"}
+{"id": "multiple_64", "result": "[uv_index.get_future(location=\"Tokyo\", date=\"06-01-2023\")]<|im_end|>"}
+{"id": "multiple_65", "result": "[flights.search(from_city=\"New York City\", to_city=\"Los Angeles\")]<|im_end|>"}
+{"id": "multiple_66", "result": "[weather_forecast(location=\"Las Vegas\", days=2)]<|im_end|>"}
+{"id": "multiple_67", "result": "[translate(text=\"Hello, how are you?\", source_language=\"en\", target_language=\"fr\")]<|im_end|>"}
+{"id": "multiple_68", "result": "[library.search_books(location=\"New York\", genre=\"historical fiction\")]<|im_end|>"}
+{"id": "multiple_69", "result": "[five_factor_model.analyse(talkative=True, nervous=True, artistic_interests=False, lazy=True, forgiving=True)]<|im_end|>"}
+{"id": "multiple_7", "result": "[ecological_impact.analyze(species=\"deer\", ecosystem=\"woodland\", location=\"Washington state\", timeframe=10)]<|im_end|>"}
+{"id": "multiple_70", "result": "[ european_history.get_monarchs(country=\"France\", century=18) ]<|im_end|>"}
+{"id": "multiple_71", "result": "[get_population(year=1954, category=\"veterans\")]<|im_end|>"}
+{"id": "multiple_72", "result": "[us_history.population_by_state_year(state=\"California\", year=1970)]<|im_end|>"}
+{"id": "multiple_73", "result": "[get_buddhist_founder_and_origin()]<|im_end|>"}
+{"id": "multiple_74", "result": "[art_auction.fetch_artwork_price(artwork_name=\"Starry Night\", artist=\"Vincent van Gogh\")]<|im_end|>"}
+{"id": "multiple_75", "result": "[weather_forecast(location=\"New York, NY\", days=7)]<|im_end|>"}
+{"id": "multiple_76", "result": "[create_sculpture(item=\"horse\", material=\"Bronze\")]<|im_end|>"}
+{"id": "multiple_77", "result": "[artwork_search.find(type=\"sculpture\", era=\"contemporary\", location=\"New York\")]<|im_end|>"}
+{"id": "multiple_78", "result": "[get_museum_info(museum=\"Natural History Museum\", city=\"London\", features=[\"timings\", \"exhibitions\", \"accessibility\"])]<|im_end|>"}
+{"id": "multiple_79", "result": "[exhibition_info(museum_name=\"Museum of Modern Art\", month=1)]<|im_end|>"}
+{"id": "multiple_8", "result": "[find_properties(location=\"San Diego, CA\", propertyType=\"villa\", bedrooms=3, budget={\"min\": 300000, \"max\": 400000})]<|im_end|>"}
+{"id": "multiple_80", "result": "[find_guitar_shop(location=\"Nashville\", services=[\"Guitar Lessons\"], instruments=[\"Violin\"])]<|im_end|>"}
+{"id": "multiple_81", "result": "[concert.book_ticket(artist=\"Eminem\", location=\"New York City\", add_ons=[\"Backstage Pass\"])]<|im_end|>"}
+{"id": "multiple_82", "result": "[audio.generate(key=\"C Major\", tempo=120)]<|im_end|>"}
+{"id": "multiple_83", "result": "[get_player_stats(player_name=\"Lionel Messi\", team_name=\"Barcelona\")]<|im_end|>"}
+{"id": "multiple_84", "result": "[getTopGoalScorers(competition=\"UEFA Champions League\", team=\"Barcelona\", number=10)]<|im_end|>"}
+{"id": "multiple_85", "result": "[get_soccer_scores(team=\"Real Madrid\", league=\"La Liga\", rounds=5)]<|im_end|>"}
+{"id": "multiple_86", "result": "[BoardGameGeek.recommend(numPlayers=2, category=\"strategy\")]<|im_end|>"}
+{"id": "multiple_87", "result": "[games.update.find(game='Cyberpunk 2077', platform='Xbox')]<|im_end|>"}
+{"id": "multiple_88", "result": "[video_games.get_player_count(game_title=\"World of Warcraft\", year=2020)]<|im_end|>"}
+{"id": "multiple_89", "result": "[recipe_search(ingredients=[\"chicken\", \"mushrooms\"], calories=500, meal=\"lunch\")]<|im_end|>"}
+{"id": "multiple_9", "result": "[calculate_average(gradeDict={'math': 90, 'science': 75, 'history': 82, 'music': 89})]<|im_end|>"}
+{"id": "multiple_90", "result": "[find_restaurant(cuisine=['Seafood'], group_size=5)]<|im_end|>"}
+{"id": "multiple_91", "result": "[recipe.find(mainIngredient=\"apple pie\", ingredientLimit=5)]<|im_end|>"}
+{"id": "multiple_92", "result": "[walgreens.vegetarian_products(location=\"Denver\"), walgreens.gluten_free_products(location=\"Denver\")]<|im_end|>"}
+{"id": "multiple_93", "result": "[hotel.book(location=\"Marriott\", roomType=\"deluxe\", nights=2, additional_services=[\"breakfast\"])]<|im_end|>"}
+{"id": "multiple_94", "result": "[hotel_room_pricing.get(hotel_name=\"Hilton New York\", room_type=\"suite\", nights=3)]<|im_end|>"}
+{"id": "multiple_95", "result": "[currency_exchange.convert(amount=200, from_currency=\"EUR\", to_currency=\"USD\")]<|im_end|>"}
+{"id": "multiple_96", "result": "[solve_quadratic_equation(a=2, b=6, c=5)]<|im_end|>"}
+{"id": "multiple_97", "result": "[geometry.area_circle(radius=10)]<|im_end|>"}
+{"id": "multiple_98", "result": "[geometry.circumference(radius=3)]<|im_end|>"}
+{"id": "multiple_99", "result": "[calculus.derivative(function=\"2*x**2\", value=1)]<|im_end|>"}
